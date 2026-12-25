@@ -17,52 +17,67 @@
   <link rel="alternate" hreflang="es" href="?lang=es">
   <link rel="alternate" hreflang="ja" href="?lang=ja">
 
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="icon.webp">
   <link rel="stylesheet" href="../shared/styles.css">
-  <style>
-    :root {
-      --color-accent: #FF6B6B;
-      --color-accent-hover: #FF8585;
-    }
-    .app-icon {
-      box-shadow: 0 20px 60px rgba(255, 107, 107, 0.2);
-    }
-  </style>
+  <link rel="stylesheet" href="../shared/showcase.css">
   <title>BeaconPad - API Health Dashboard</title>
 </head>
-<body>
-  <nav class="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-content">
-      <a href="index.html" class="logo" aria-label="BeaconPad Home">
-        <span class="logo-icon" style="font-size: 1.5rem;">&#128225;</span>
-        BeaconPad
-      </a>
-      <div class="nav-links">
-        <a href="support.html" data-i18n="nav.support">Support</a>
-        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
-      </div>
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
-        <button class="lang-btn" data-lang="de" aria-label="Deutsch">DE</button>
-        <button class="lang-btn" data-lang="es" aria-label="Español">ES</button>
-        <button class="lang-btn" data-lang="ja" aria-label="Japanese">JA</button>
-      </div>
+<body class="product" data-app="beaconpad">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="../" aria-label="OP Apps">
+      <img src="icon.webp" alt="" width="44" height="44">
+      BeaconPad
+    </a>
+    <div id="site-links" class="site-links">
+      <a href="support.html" data-i18n="nav.support">Support</a>
+      <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
     </div>
+    <label class="picker" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+      <select aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="es" lang="es">Español</option>
+        <option value="ja" lang="ja">日本語</option>
+      </select>
+    </label>
+    <button class="menu" type="button" aria-controls="site-links" aria-expanded="false" aria-label="Menu" hidden></button>
   </nav>
 
+  <main>
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-content">
-      <div class="app-icon" style="width: 120px; height: 120px; background: linear-gradient(135deg, #FF6B6B 0%, #FF4757 100%); border-radius: 24px; display: flex; align-items: center; justify-content: center; font-size: 3.5rem; margin: 0 auto var(--spacing-lg);">&#128225;</div>
-      <h1 id="hero-title" data-i18n="hero.title">API Health Dashboard</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">BeaconPad monitors your APIs around the clock. Get instant status updates, response time sparklines, SSL certificate warnings, and push notifications when things go wrong.</p>
-      <div class="hero-badges">
-        <span class="badge" data-i18n="hero.badge.realtime">Real-time Monitoring</span>
-        <span class="badge" data-i18n="hero.badge.notifications">Push Notifications</span>
-        <span class="badge" data-i18n="hero.badge.ssl">SSL Warnings</span>
+    <div class="art" aria-hidden="true"></div>
+    <div class="stage">
+      <div class="hero-copy">
+        <h1 id="hero-title" data-i18n="hero.title">How are your APIs doing?</h1>
+        <p data-i18n="hero.subtitle">Track uptime, response times and expiring SSL certificates from one dashboard on your iPhone or iPad.</p>
+        <div class="actions">
+          <a href="https://apps.apple.com/us/app/beaconpad/id6759147151" class="cta-button" data-i18n="hero.cta">View in App Store</a>
+          <small data-i18n="hero.note">iPhone and iPad</small>
+        </div>
       </div>
-      <a href="https://apps.apple.com/us/app/beaconpad/id6759147151" class="cta-button" data-i18n="hero.cta" target="_blank" rel="noopener">
-        Download on App Store
-      </a>
+      <figure class="preview">
+        <div class="phone">
+          <img src="screenshot-1.png" alt="BeaconPad dashboard with API status overview" fetchpriority="high">
+          <img src="screenshot-2.png" alt="BeaconPad down alert filter" hidden loading="lazy">
+          <img src="screenshot-3.png" alt="BeaconPad monitor detail with response time chart" hidden loading="lazy">
+          <img src="screenshot-4.png" alt="BeaconPad response time chart 7-day view" hidden loading="lazy">
+          <img src="screenshot-5.png" alt="BeaconPad SSL certificate warning for down service" hidden loading="lazy">
+          <img src="screenshot-6.png" alt="BeaconPad iPad split view" hidden loading="lazy">
+        </div>
+        <figcaption hidden>
+          <button type="button" data-step="-1" aria-label="Previous screenshot"></button>
+          <div aria-live="polite">
+            <span data-i18n="preview.1">Dashboard</span>
+            <span data-i18n="preview.2" hidden>Downtime</span>
+            <span data-i18n="preview.3" hidden>Monitor</span>
+            <span data-i18n="preview.4" hidden>Response times</span>
+            <span data-i18n="preview.5" hidden>SSL alerts</span>
+            <span data-i18n="preview.6" hidden>Split view</span>
+          </div>
+          <button type="button" data-step="1" aria-label="Next screenshot"></button>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -74,51 +89,29 @@
       </div>
       <div class="features-grid">
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128994;</span>
           <h3 data-i18n="features.dashboard.title">Monitor Dashboard</h3>
           <p data-i18n="features.dashboard.desc">See all your APIs at a glance with color-coded status indicators.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128200;</span>
           <h3 data-i18n="features.sparklines.title">Response Sparklines</h3>
           <p data-i18n="features.sparklines.desc">Mini charts showing response time trends over the last 24 hours.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128274;</span>
           <h3 data-i18n="features.ssl.title">SSL Warnings</h3>
           <p data-i18n="features.ssl.desc">Get notified before your SSL certificates expire.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128276;</span>
           <h3 data-i18n="features.notifications.title">Push Notifications</h3>
           <p data-i18n="features.notifications.desc">Instant alerts when an endpoint goes down or recovers.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#9203;</span>
           <h3 data-i18n="features.background.title">Background Checks</h3>
           <p data-i18n="features.background.desc">Monitor your APIs even when the app is closed.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128202;</span>
           <h3 data-i18n="features.history.title">Uptime History</h3>
           <p data-i18n="features.history.desc">Track uptime percentages and incident history over time.</p>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="screenshots" aria-labelledby="screenshots-title">
-    <div class="container">
-      <div class="section-header">
-        <h2 id="screenshots-title" data-i18n="screenshots.title">See It in Action</h2>
-      </div>
-      <div class="screenshots-carousel" role="region" aria-label="App screenshots">
-        <img src="screenshot-1.png" alt="BeaconPad dashboard with API status overview" class="screenshot" loading="lazy">
-        <img src="screenshot-2.png" alt="BeaconPad down alert filter" class="screenshot" loading="lazy">
-        <img src="screenshot-3.png" alt="BeaconPad monitor detail with response time chart" class="screenshot" loading="lazy">
-        <img src="screenshot-4.png" alt="BeaconPad response time chart 7-day view" class="screenshot" loading="lazy">
-        <img src="screenshot-5.png" alt="BeaconPad SSL certificate warning for down service" class="screenshot" loading="lazy">
-        <img src="screenshot-6.png" alt="BeaconPad iPad split view" class="screenshot" loading="lazy">
       </div>
     </div>
   </section>
@@ -132,35 +125,30 @@
       </div>
       <div class="whats-new-list">
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#128994;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item1.title">Real-time Dashboard</h3>
             <p data-i18n="whatsnew.item1.desc">Color-coded status dots, response time sparklines, and aggregate health summary. See all your APIs at a glance.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#128200;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item2.title">Response Time Charts</h3>
             <p data-i18n="whatsnew.item2.desc">Interactive line charts with p50-p95 fill, anomaly markers, and time windows from 1 hour to 30 days.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#128276;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item3.title">Smart Notifications</h3>
             <p data-i18n="whatsnew.item3.desc">Down alerts with flap protection (2 consecutive failures). Recovery notifications include downtime duration. Quiet hours support.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#128274;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item4.title">SSL Certificate Monitoring</h3>
             <p data-i18n="whatsnew.item4.desc">Automatic SSL expiry detection with proactive warnings at 30, 14, 7, 3, and 1 day thresholds.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#9203;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item5.title">Background Monitoring</h3>
             <p data-i18n="whatsnew.item5.desc">Background health checks even when the app is closed. Prioritizes down monitors and batches up to 15 endpoints.</p>
@@ -187,7 +175,7 @@
           <li data-i18n="pro.feature4">SSL expiry alerts</li>
           <li data-i18n="pro.feature5">iCloud sync</li>
         </ul>
-        <a href="https://apps.apple.com/us/app/beaconpad/id6759147151" class="cta-button" target="_blank" rel="noopener" data-i18n="hero.cta">Download on App Store</a>
+        <a href="https://apps.apple.com/us/app/beaconpad/id6759147151" class="cta-button" data-i18n="hero.cta">View in App Store</a>
       </div>
     </div>
   </section>
@@ -196,16 +184,15 @@
     <div class="container">
       <h2 id="download-title" data-i18n="download.title">Download Now</h2>
       <p data-i18n="download.subtitle">BeaconPad is available on the App Store for iPhone and iPad.</p>
-      <a href="https://apps.apple.com/us/app/beaconpad/id6759147151" class="cta-button" target="_blank" rel="noopener" aria-label="Download BeaconPad on the App Store">
-        Download on App Store
-      </a>
+      <a href="https://apps.apple.com/us/app/beaconpad/id6759147151" class="cta-button" data-i18n="hero.cta">View in App Store</a>
     </div>
   </section>
 
+  </main>
   <footer role="contentinfo">
     <div class="container">
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../">All Apps</a>
+        <a href="../" data-i18n="footer.allapps">All Apps</a>
         <a href="support.html" data-i18n="footer.support">Support</a>
         <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
       </nav>
@@ -215,6 +202,7 @@
 
   <script src="i18n.js"></script>
   <script src="../shared/i18n-base.js"></script>
+  <script src="../shared/showcase.js"></script>
   <script data-goatcounter="https://op-apps.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>

@@ -2,16 +2,20 @@
 
 const translations = {
   en: {
+    "footer.allapps": "All apps",
     // Nav
     "nav.support": "Support",
     "nav.privacy": "Privacy",
 
     // Hero
-    "hero.title": "Debug your API without opening your laptop.",
-    "hero.subtitle": "ProbePad is a native API client for iPhone and iPad. Paste a cURL command, run it, and read what came back.",
-    "hero.badge.curl": "cURL import is free",
-    "hero.badge.protocols": "REST · GraphQL · WebSocket",
-    "hero.badge.noaccount": "No account",
+    "hero.title": "Debug your API without a laptop.",
+    "hero.subtitle": "Paste a cURL command, run it and inspect the response on your iPhone or iPad.",
+    "hero.note": "Free to start.\nNo account needed.",
+    "preview.2": "Response",
+    "preview.1": "Import cURL",
+    "preview.3": "Collections",
+    "preview.4": "GraphQL",
+    "preview.5": "Privacy",
     "steps.title": "From cURL to response in three steps",
     "steps.1.title": "1. Reuse your request",
     "steps.1.desc": "Paste a cURL command and get an editable request. Free.",
@@ -38,7 +42,7 @@ const translations = {
     "whatsnew.item3.desc": "Postman and OpenAPI import are now in the + menu as well as in Settings.",
     "whatsnew.item4.title": "A PRO screen that shows what you get",
     "whatsnew.item4.desc": "The PRO screen opened from Settings now shows what PRO adds, instead of leading with a single feature.",
-    "hero.cta": "Download on App Store",
+    "hero.cta": "View in App Store",
 
     // What's New
     "whatsnew.title": "What's New",
@@ -138,14 +142,18 @@ const translations = {
   },
 
   de: {
+    "footer.allapps": "Alle Apps",
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
 
-    "hero.title": "Debugge deine API, ohne den Laptop aufzuklappen.",
-    "hero.subtitle": "ProbePad ist ein nativer API-Client für iPhone und iPad. Füge einen cURL-Befehl ein, führe ihn aus und lies, was zurückkommt.",
-    "hero.badge.curl": "cURL-Import kostenlos",
-    "hero.badge.protocols": "REST · GraphQL · WebSocket",
-    "hero.badge.noaccount": "Kein Konto",
+    "hero.title": "Debugge deine API ohne Laptop.",
+    "hero.subtitle": "Füge einen cURL-Befehl ein, führe ihn aus und prüfe die Antwort auf deinem iPhone oder iPad.",
+    "hero.note": "Kostenlos starten. Kein Konto nötig.",
+    "preview.2": "Antwort",
+    "preview.1": "cURL-Import",
+    "preview.3": "Sammlungen",
+    "preview.4": "GraphQL",
+    "preview.5": "Datenschutz",
     "steps.title": "In drei Schritten vom cURL-Befehl zur Antwort",
     "steps.1.title": "1. Nutze deine Anfrage weiter",
     "steps.1.desc": "cURL-Befehl einfügen und eine bearbeitbare Anfrage erhalten. Kostenlos.",
@@ -269,14 +277,18 @@ const translations = {
   },
 
   es: {
+    "footer.allapps": "Todas las apps",
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
 
-    "hero.title": "Depura tu API sin abrir el portátil.",
-    "hero.subtitle": "ProbePad es un cliente de API nativo para iPhone y iPad. Pega un comando cURL, ejecútalo y lee lo que devuelve.",
-    "hero.badge.curl": "Importación de cURL gratis",
-    "hero.badge.protocols": "REST · GraphQL · WebSocket",
-    "hero.badge.noaccount": "Sin cuenta",
+    "hero.title": "Depura tu API sin portátil.",
+    "hero.subtitle": "Pega un comando cURL, ejecútalo y revisa la respuesta en tu iPhone o iPad.",
+    "hero.note": "Empieza gratis. Sin cuenta.",
+    "preview.2": "Respuesta",
+    "preview.1": "Importar cURL",
+    "preview.3": "Colecciones",
+    "preview.4": "GraphQL",
+    "preview.5": "Privacidad",
     "steps.title": "De cURL a la respuesta en tres pasos",
     "steps.1.title": "1. Reutiliza tu solicitud",
     "steps.1.desc": "Pega un comando cURL y obtén una solicitud editable. Gratis.",
@@ -400,14 +412,18 @@ const translations = {
   },
 
   ja: {
+    "footer.allapps": "すべてのアプリ",
     "nav.support": "サポート",
     "nav.privacy": "プライバシー",
 
-    "hero.title": "ノートPCを開かずに、APIをデバッグ。",
-    "hero.subtitle": "ProbePadは、iPhoneとiPadのためのネイティブAPIクライアントです。cURLコマンドを貼り付けて実行し、返ってきた内容を確認できます。",
-    "hero.badge.curl": "cURLインポートは無料",
-    "hero.badge.protocols": "REST · GraphQL · WebSocket",
-    "hero.badge.noaccount": "アカウント不要",
+    "hero.title": "ノートPCなしでAPIをデバッグ。",
+    "hero.subtitle": "cURLコマンドを貼り付けて実行し、iPhoneやiPadでレスポンスを確認できます。",
+    "hero.note": "無料で開始。アカウント不要。",
+    "preview.2": "レスポンス",
+    "preview.1": "cURLの読み込み",
+    "preview.3": "コレクション",
+    "preview.4": "GraphQL",
+    "preview.5": "プライバシー",
     "steps.title": "cURLからレスポンスまで、3ステップ",
     "steps.1.title": "1. 手元のリクエストを使う",
     "steps.1.desc": "cURLコマンドを貼り付けると、編集できるリクエストになります。無料。",

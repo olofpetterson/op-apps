@@ -8,11 +8,12 @@ const translations = {
 
     // Hero
     "hero.title": "What did you lift last time?",
-    "hero.subtitle": "Kiloverk is a strength training log for iPhone and Apple Watch. Choose your exercise, adjust the weight and tap Log set. Next time, your last result is waiting beside the set.",
+    "hero.subtitle": "Log each set on your iPhone or Apple Watch. See your last weight and reps right beside your next set.",
+    "hero.note": "Free logging",
+    "preview.1": "Progress",
+    "preview.2": "Log a set",
+    "preview.3": "Program",
     "hero.cta": "Coming soon to the App Store",
-    "hero.badge.free": "Logging is free",
-    "hero.badge.watch": "iPhone and Apple Watch",
-    "hero.badge.noads": "No ads, no account",
 
     // Features
     "features.title": "Made for the next comparable workout",
@@ -139,11 +140,12 @@ const translations = {
 
     // Hero
     "hero.title": "Vad tog du förra gången?",
-    "hero.subtitle": "Kiloverk är en träningslogg för styrketräning på iPhone och Apple Watch. Välj övningen, justera vikten och tryck på Set klart. Nästa gång står ditt senaste resultat intill setet.",
+    "hero.subtitle": "Logga varje set på din iPhone eller Apple Watch. Se förra passets vikt och reps bredvid nästa set.",
+    "hero.note": "Gratis träningslogg",
+    "preview.1": "Framsteg",
+    "preview.2": "Logga ett set",
+    "preview.3": "Program",
     "hero.cta": "Kommer snart till App Store",
-    "hero.badge.free": "Loggen är gratis",
-    "hero.badge.watch": "iPhone och Apple Watch",
-    "hero.badge.noads": "Ingen reklam, inget konto",
 
     // Features
     "features.title": "Byggd för nästa jämförbara pass",

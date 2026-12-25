@@ -2,135 +2,147 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="OP Apps - A collection of developer tools for iOS. ProbePad, GuardPad, DeltaPad, and BeaconPad.">
-
-  <meta property="og:title" content="OP Apps - Developer Tools for iOS">
-  <meta property="og:description" content="A collection of powerful developer tools for iPhone and iPad.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OP Apps — Apps by Olof Petterson</title>
+  <meta name="description" content="Explore Olof Petterson’s apps for iPhone, iPad and Apple Watch, from developer tools to games, music and fitness.">
+  <meta property="og:title" content="OP Apps — Apps by Olof Petterson">
+  <meta property="og:description" content="Developer tools, games, music and fitness apps for iPhone, iPad and Apple Watch.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://olofpetterson.github.io/op-apps/">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="OP Apps - Developer Tools for iOS">
-
+  <link rel="icon" href="shared/op.svg">
   <link rel="alternate" hreflang="en" href="?lang=en">
   <link rel="alternate" hreflang="de" href="?lang=de">
   <link rel="alternate" hreflang="es" href="?lang=es">
   <link rel="alternate" hreflang="ja" href="?lang=ja">
-
   <link rel="stylesheet" href="shared/styles.css">
-  <style>
-    :root {
-      --color-accent: #7C3AED;
-      --color-accent-hover: #8B5CF6;
-    }
-  </style>
-  <title>OP Apps - Developer Tools for iOS</title>
+  <link rel="stylesheet" href="shared/showcase.css">
 </head>
-<body>
-  <nav class="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-content">
-      <a href="index.html" class="logo" aria-label="OP Apps Home">
-        <span class="logo-icon" style="font-size: 1.5rem;">&#128241;</span>
-        OP Apps
-      </a>
-      <div class="nav-links"></div>
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
-        <button class="lang-btn" data-lang="de" aria-label="Deutsch">DE</button>
-        <button class="lang-btn" data-lang="es" aria-label="Español">ES</button>
-        <button class="lang-btn" data-lang="ja" aria-label="Japanese">JA</button>
-      </div>
+<body class="portfolio">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="./"><img src="shared/op.svg" alt="" width="44" height="44">OP Apps</a>
+    <div id="site-links" class="site-links">
+      <a href="https://apps.apple.com/developer/olof-petterson/id1808256024">App Store ↗</a>
+      <a href="mailto:op.apps@outlook.com" data-i18n="contact">Contact</a>
     </div>
+    <label class="picker" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+      <select aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="es" lang="es">Español</option>
+        <option value="ja" lang="ja">日本語</option>
+      </select>
+    </label>
+    <button class="menu" type="button" aria-controls="site-links" aria-expanded="false" aria-label="Menu" hidden></button>
   </nav>
 
-  <section class="hub-hero" aria-labelledby="hub-title">
-    <div class="container">
-      <h1 id="hub-title" data-i18n="hub.title">Developer Tools for iOS</h1>
-      <p class="hero-subtitle" data-i18n="hub.subtitle">A collection of powerful tools for developers, built for iPhone and iPad.</p>
-    </div>
-  </section>
-
-  <section class="apps-section" aria-labelledby="apps-title">
-    <div class="container">
-      <h2 id="apps-title" class="visually-hidden">Our Apps</h2>
-      <div class="apps-grid">
-        <a href="probepad/" class="app-card" style="--card-accent: #00FF66;">
-          <div class="app-card-icon" style="background: linear-gradient(135deg, #00FF66 0%, #00CC52 100%);">&#128268;</div>
-          <div class="app-card-content">
-            <h3>ProbePad</h3>
-            <p data-i18n="hub.probepad.tagline">API Client for iOS</p>
-            <span class="app-card-badge available" data-i18n="hub.badge.available">Available</span>
-          </div>
-        </a>
-
-        <a href="guardpad/" class="app-card" style="--card-accent: #FFB000;">
-          <div class="app-card-icon" style="background: linear-gradient(135deg, #FFB000 0%, #FF9500 100%);">&#128737;</div>
-          <div class="app-card-content">
-            <h3>GuardPad</h3>
-            <p data-i18n="hub.guardpad.tagline">HTTP Security Scanner</p>
-            <span class="app-card-badge available" data-i18n="hub.badge.available">Available</span>
-          </div>
-        </a>
-
-        <a href="deltapad/" class="app-card" style="--card-accent: #00BFFF;">
-          <div class="app-card-icon" style="background: linear-gradient(135deg, #00BFFF 0%, #0099CC 100%);">&#128295;</div>
-          <div class="app-card-content">
-            <h3>DeltaPad</h3>
-            <p data-i18n="hub.deltapad.tagline">20 Dev Tools. One App.</p>
-            <span class="app-card-badge available" data-i18n="hub.badge.available">Available</span>
-          </div>
-        </a>
-
-        <a href="beaconpad/" class="app-card" style="--card-accent: #FF6B6B;">
-          <div class="app-card-icon" style="background: linear-gradient(135deg, #FF6B6B 0%, #FF4757 100%);">&#128225;</div>
-          <div class="app-card-content">
-            <h3>BeaconPad</h3>
-            <p data-i18n="hub.beaconpad.tagline">API Health Dashboard</p>
-            <span class="app-card-badge available" data-i18n="hub.badge.available">Available</span>
-          </div>
-        </a>
-
-        <a href="voltline/" class="app-card" style="--card-accent: #E040FB;">
-          <div class="app-card-icon" style="background: linear-gradient(135deg, #E040FB 0%, #AB00D9 100%);">&#9889;</div>
-          <div class="app-card-content">
-            <h3>Voltline</h3>
-            <p data-i18n="hub.voltline.tagline">Synthwave Tower Defense</p>
-            <span class="app-card-badge available" data-i18n="hub.badge.available">Available</span>
-          </div>
-        </a>
+  <main>
+    <header>
+      <h1 data-i18n="title">Apps by Olof Petterson</h1>
+      <div class="filters" role="group" aria-label="Categories" hidden>
+        <button type="button" data-filter="all" aria-pressed="true" data-i18n="all">All apps</button>
+        <button type="button" data-filter="tools" aria-pressed="false" data-i18n="tools">Tools</button>
+        <button type="button" data-filter="games" aria-pressed="false" data-i18n="games">Games</button>
+        <button type="button" data-filter="music" aria-pressed="false" data-i18n="music">Music</button>
+        <button type="button" data-filter="fitness" aria-pressed="false" data-i18n="fitness">Fitness</button>
       </div>
+    </header>
+    <div class="catalog">
+      <a class="tile" href="probepad/" data-app="probepad" data-category="tools">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="probepad/icon.webp">
+          <h2>ProbePad</h2>
+          <p data-i18n="probepad">API client for iPhone and iPad</p>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <div class="phone"><img src="probepad/screenshot-2.png" alt=""></div>
+      </a>
+      <a class="tile" href="voltline/" data-app="voltline" data-category="games">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="voltline/icon.webp">
+          <h2>Voltline</h2>
+          <p data-i18n="voltline">Synthwave tower defense</p>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <div class="phone"><img src="voltline/screenshot-1.png" alt=""></div>
+      </a>
+      <a class="tile" href="technobuddy/" data-app="technobuddy" data-category="music">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="technobuddy/icon.webp">
+          <h2>TechnoBuddy</h2>
+          <p data-i18n="technobuddy">Live BPM and spectrum analyzer</p>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <div class="phone"><img src="technobuddy/preview-1.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tile" href="guardpad/" data-app="guardpad" data-category="tools">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="guardpad/icon.webp">
+          <h2>GuardPad</h2>
+          <p data-i18n="guardpad">Website security scanner</p>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <div class="phone"><img src="guardpad/screenshot-1.png" alt="" loading="lazy"></div>
+      </a>
+      <a class="tile" href="deltapad/" data-app="deltapad" data-category="tools">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="deltapad/icon.webp">
+          <h2>DeltaPad</h2>
+          <p data-i18n="deltapad">20 offline developer tools</p>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <div class="phone"><img src="deltapad/screenshot-1.png" alt="" loading="lazy"></div>
+      </a>
+      <a class="tile" href="beaconpad/" data-app="beaconpad" data-category="tools">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="beaconpad/icon.webp">
+          <h2>BeaconPad</h2>
+          <p data-i18n="beaconpad">API and server monitoring</p>
+          <span class="arrow" aria-hidden="true"></span>
+        </div>
+        <div class="phone"><img src="beaconpad/screenshot-1.png" alt="" loading="lazy"></div>
+      </a>
+      <a class="tile" href="singivo/" data-app="singivo" data-category="music">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="singivo/icon.webp">
+          <h2>Singivo</h2>
+          <p data-i18n="singivo">Singing lessons for beginners</p>
+          <span class="soon" data-i18n="soon">Coming soon</span>
+        </div>
+        <div class="phone"><img src="singivo/preview-1.webp" alt="" loading="lazy"></div>
+      </a>
+      <a class="tile" href="kiloverk/" data-app="kiloverk" data-category="fitness">
+        <div class="art" aria-hidden="true"></div>
+        <div class="tile-copy">
+          <img class="tile-icon" alt="" width="68" height="68" src="kiloverk/icon.webp">
+          <h2>Kiloverk</h2>
+          <p data-i18n="kiloverk">Strength training log</p>
+          <span class="soon" data-i18n="soon">Coming soon</span>
+        </div>
+        <div class="phone"><img src="kiloverk/preview-1.webp" alt="" loading="lazy"></div>
+      </a>
     </div>
-  </section>
+  </main>
 
-  <section class="hub-about" aria-labelledby="about-title">
-    <div class="container container--narrow">
-      <h2 id="about-title" data-i18n="hub.about.title">About OP Apps</h2>
-      <p data-i18n="hub.about.desc">All apps are designed with privacy in mind. Your data stays on your device. No tracking, no ads.</p>
-      <div class="hub-features">
-        <div class="hub-feature">
-          <span class="hub-feature-icon">&#128274;</span>
-          <span data-i18n="hub.about.privacy">Privacy First</span>
-        </div>
-        <div class="hub-feature">
-          <span class="hub-feature-icon">&#128683;</span>
-          <span data-i18n="hub.about.noads">No Ads</span>
-        </div>
-        <div class="hub-feature">
-          <span class="hub-feature-icon">&#9989;</span>
-          <span data-i18n="hub.about.onetimepurchase">One-Time Purchase</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer role="contentinfo">
-    <div class="container">
-      <p class="copyright" data-i18n="footer.copyright">&copy; 2026 Olof Petterson. All rights reserved.</p>
-    </div>
+  <footer>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="ironwing/support.html" data-i18n="support">Ironwing support</a>
+      <a href="mailto:op.apps@outlook.com" data-i18n="contact">Contact</a>
+      <a href="https://apps.apple.com/developer/olof-petterson/id1808256024">App Store ↗</a>
+    </nav>
+    <p class="copyright">© 2026 Olof Petterson</p>
   </footer>
 
   <script src="i18n.js"></script>
   <script src="shared/i18n-base.js"></script>
+  <script src="shared/showcase.js"></script>
   <script data-goatcounter="https://op-apps.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>

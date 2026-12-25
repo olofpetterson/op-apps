@@ -21,52 +21,67 @@
   <link rel="alternate" hreflang="es" href="?lang=es">
   <link rel="alternate" hreflang="ja" href="?lang=ja">
 
+  <link rel="icon" href="icon.webp">
   <link rel="stylesheet" href="../shared/styles.css">
-  <style>
-    :root {
-      --color-accent: #E040FB;
-      --color-accent-hover: #EA6FFC;
-    }
-    .app-icon {
-      box-shadow: 0 20px 60px rgba(224, 64, 251, 0.2);
-    }
-  </style>
+  <link rel="stylesheet" href="../shared/showcase.css">
   <title>Voltline: Tower Defense - Synthwave Tower Defense</title>
 </head>
-<body>
-  <!-- Navigation -->
-  <nav class="navbar" role="navigation" aria-label="Main navigation">
-    <div class="nav-content">
-      <a href="index.html" class="logo" aria-label="Voltline Home">
-        Voltline
-      </a>
-      <div class="nav-links">
-        <a href="support.html" data-i18n="nav.support">Support</a>
-        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
-      </div>
-      <div class="language-switcher" role="group" aria-label="Language selection">
-        <button class="lang-btn active" data-lang="en" aria-label="English">EN</button>
-        <button class="lang-btn" data-lang="de" aria-label="Deutsch">DE</button>
-        <button class="lang-btn" data-lang="es" aria-label="Español">ES</button>
-        <button class="lang-btn" data-lang="ja" aria-label="Japanese">JA</button>
-      </div>
+<body class="product" data-app="voltline">
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="brand" href="../" aria-label="OP Apps">
+      <img src="icon.webp" alt="" width="44" height="44">
+      Voltline
+    </a>
+    <div id="site-links" class="site-links">
+      <a href="support.html" data-i18n="nav.support">Support</a>
+      <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
     </div>
+    <label class="picker" hidden>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M2 12h20"/></svg>
+      <select aria-label="Language">
+        <option value="en" lang="en">English</option>
+        <option value="de" lang="de">Deutsch</option>
+        <option value="es" lang="es">Español</option>
+        <option value="ja" lang="ja">日本語</option>
+      </select>
+    </label>
+    <button class="menu" type="button" aria-controls="site-links" aria-expanded="false" aria-label="Menu" hidden></button>
   </nav>
 
-  <!-- Hero Section -->
+  <main>
   <section class="hero" aria-labelledby="hero-title">
-    <div class="hero-content">
-      <h1 id="hero-title" data-i18n="hero.title">Synthwave Tower Defense</h1>
-      <p class="hero-subtitle" data-i18n="hero.subtitle">Voltline is a premium tower defense game wrapped in a cyberpunk-synthwave aesthetic. 30 campaign levels, roguelite mode, survival, weekly challenges, epic bosses, and a procedural soundtrack. No ads. No pay-to-win.</p>
-      <div class="hero-badges">
-        <span class="badge" data-i18n="hero.badge.levels">30 Levels</span>
-        <span class="badge" data-i18n="hero.badge.roguelite">Roguelite Mode</span>
-        <span class="badge" data-i18n="hero.badge.synergies">Tower Synergies</span>
-        <span class="badge" data-i18n="hero.badge.bosses">Epic Bosses</span>
+    <div class="art" aria-hidden="true"></div>
+    <div class="stage">
+      <div class="hero-copy">
+        <h1 id="hero-title" data-i18n="hero.title">Defend the neon grid.</h1>
+        <p data-i18n="hero.subtitle">Pair towers, unleash combos and hold back waves of enemies in this synthwave tower defense game.</p>
+        <div class="actions">
+          <a href="https://apps.apple.com/app/voltline-tower-defense/id6760507113" class="cta-button" data-i18n="hero.cta">View in App Store</a>
+          <small data-i18n="hero.note">30 campaign levels</small>
+        </div>
       </div>
-      <a href="#download" class="cta-button" data-i18n="hero.cta">
-        Download on App Store
-      </a>
+      <figure class="preview">
+        <div class="phone">
+          <img src="screenshot-1.png" alt="Voltline gameplay action with towers defending against an enemy wave" fetchpriority="high">
+          <img src="screenshot-2.png" alt="Voltline epic boss encounter with multi-phase mechanics" hidden loading="lazy">
+          <img src="screenshot-3.png" alt="Voltline tower synergies in action" hidden loading="lazy">
+          <img src="screenshot-4.png" alt="Voltline roguelite draft screen" hidden loading="lazy">
+          <img src="screenshot-5.png" alt="Voltline Slow Field synergy triggering" hidden loading="lazy">
+          <img src="screenshot-6.png" alt="Voltline career stats dashboard" hidden loading="lazy">
+        </div>
+        <figcaption hidden>
+          <button type="button" data-step="-1" aria-label="Previous screenshot"></button>
+          <div aria-live="polite">
+            <span data-i18n="preview.1">Defenses</span>
+            <span data-i18n="preview.2" hidden>Boss battle</span>
+            <span data-i18n="preview.3" hidden>Tower pairs</span>
+            <span data-i18n="preview.4" hidden>Draft</span>
+            <span data-i18n="preview.5" hidden>Slow field</span>
+            <span data-i18n="preview.6" hidden>Career</span>
+          </div>
+          <button type="button" data-step="1" aria-label="Next screenshot"></button>
+        </figcaption>
+      </figure>
     </div>
   </section>
 
@@ -79,62 +94,37 @@
       </div>
       <div class="features-grid">
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#9889;</span>
           <h3 data-i18n="features.campaign.title">30 Levels &times; 3 Difficulties</h3>
           <p data-i18n="features.campaign.desc">Battle through 30 handcrafted levels across 3 acts. Normal, Hard, or Insane &mdash; each scales enemy HP, speed, and your economy.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#127922;</span>
           <h3 data-i18n="features.roguelite.title">Roguelite Mode</h3>
           <p data-i18n="features.roguelite.desc">Start with EMP and one random tower. Draft new towers every 3 waves. Maps rotate every 5 waves with escalating modifiers.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128279;</span>
           <h3 data-i18n="features.synergies.title">Tower Synergies</h3>
           <p data-i18n="features.synergies.desc">Cryo-Burn, Ionized Grid, Suppression Field, and the new Slow Field &mdash; place towers strategically to trigger powerful combination effects.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#128127;</span>
           <h3 data-i18n="features.bosses.title">Epic Boss Encounters</h3>
           <p data-i18n="features.bosses.desc">19+ unique boss levels with multi-phase mechanics and crisis-tier soundtrack swells. Master each boss to clear the campaign.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#127942;</span>
           <h3 data-i18n="features.challenges.title">Weekly Challenges &amp; Survival</h3>
           <p data-i18n="features.challenges.desc">Rotating weekly modifiers and an endless survival mode for leaderboard chasers. Career stats and shareable victory cards track every run.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#127925;</span>
           <h3 data-i18n="features.soundtrack.title">Dynamic Soundtrack</h3>
           <p data-i18n="features.soundtrack.desc">Procedurally generated synthwave layers that react to gameplay. Ambient pads, driving bass, crisis rhythms. Every session sounds different.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#9855;</span>
           <h3 data-i18n="features.accessible.title">Fully Accessible</h3>
           <p data-i18n="features.accessible.desc">Colorblind mode with geometric symbols and pattern fills. Reduced Motion simplifies animations. Every player can enjoy the full experience.</p>
         </article>
         <article class="feature-card">
-          <span class="feature-icon" aria-hidden="true">&#127919;</span>
           <h3 data-i18n="features.premium.title">Premium Experience</h3>
           <p data-i18n="features.premium.desc">No ads, no loot boxes, no gacha. Earn everything through gameplay. 12+ unlockable tower color schemes with HDR bloom.</p>
         </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- Screenshots Section -->
-  <section class="screenshots" aria-labelledby="screenshots-title">
-    <div class="container">
-      <div class="section-header">
-        <h2 id="screenshots-title" data-i18n="screenshots.title">See It in Action</h2>
-      </div>
-      <div class="screenshots-carousel" role="region" aria-label="App screenshots">
-        <img src="screenshot-1.png" alt="Voltline gameplay action with towers defending against an enemy wave" class="screenshot" loading="lazy">
-        <img src="screenshot-2.png" alt="Voltline epic boss encounter with multi-phase mechanics" class="screenshot" loading="lazy">
-        <img src="screenshot-3.png" alt="Voltline tower synergies in action" class="screenshot" loading="lazy">
-        <img src="screenshot-4.png" alt="Voltline roguelite draft screen" class="screenshot" loading="lazy">
-        <img src="screenshot-5.png" alt="Voltline Slow Field synergy triggering" class="screenshot" loading="lazy">
-        <img src="screenshot-6.png" alt="Voltline career stats dashboard" class="screenshot" loading="lazy">
       </div>
     </div>
   </section>
@@ -148,28 +138,24 @@
       </div>
       <div class="whats-new-list">
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#10052;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item1.title">Slow Field Synergy</h3>
             <p data-i18n="whatsnew.item1.desc">A new Core Depth synergy joins Cryo-Burn, Ionized Grid, and Suppression Field. Slow Field bleeds momentum from enemies inside its radius — perfect for funneling waves into your highest-DPS towers.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#128127;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item2.title">More Boss Encounters</h3>
             <p data-i18n="whatsnew.item2.desc">19+ unique boss levels with multi-phase mechanics. Each boss has its own crisis-tier soundtrack swell and a tell that rewards careful tower placement.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#127942;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item3.title">Weekly Challenges &amp; Survival</h3>
             <p data-i18n="whatsnew.item3.desc">A new endless Survival mode and rotating Weekly Challenges with hand-picked modifiers. Climb the Game Center leaderboard, then start over on a fresh map next week.</p>
           </div>
         </div>
         <div class="whats-new-item">
-          <span class="whats-new-icon" aria-hidden="true">&#128202;</span>
           <div class="whats-new-content">
             <h3 data-i18n="whatsnew.item4.title">Career Stats &amp; Share Cards</h3>
             <p data-i18n="whatsnew.item4.desc">A lifetime stats dashboard tracks waves cleared, towers placed, synergies triggered, and bosses defeated. Tap to mint a shareable victory card after every run.</p>
@@ -184,20 +170,15 @@
     <div class="container">
       <h2 id="download-title" data-i18n="download.title">Ready to Defend?</h2>
       <p data-i18n="download.subtitle">Download Voltline and hold the grid.</p>
-      <a href="#" class="cta-button" target="_blank" rel="noopener" aria-label="Download Voltline on the App Store">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
-        </svg>
-        <span data-i18n="hero.cta">Download on App Store</span>
-      </a>
+      <a href="https://apps.apple.com/app/voltline-tower-defense/id6760507113" class="cta-button" data-i18n="hero.cta">View in App Store</a>
     </div>
   </section>
 
-  <!-- Footer -->
+  </main>
   <footer role="contentinfo">
     <div class="container">
       <nav class="footer-links" aria-label="Footer navigation">
-        <a href="../">All Apps</a>
+        <a href="../" data-i18n="footer.allapps">All Apps</a>
         <a href="support.html" data-i18n="footer.support">Support</a>
         <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
       </nav>
@@ -207,6 +188,7 @@
 
   <script src="i18n.js"></script>
   <script src="../shared/i18n-base.js"></script>
+  <script src="../shared/showcase.js"></script>
   <script data-goatcounter="https://op-apps.goatcounter.com/count"
           async src="//gc.zgo.at/count.js"></script>
 </body>

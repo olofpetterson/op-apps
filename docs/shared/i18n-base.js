@@ -11,13 +11,17 @@ function t(key) {
 
 // Set language
 function setLanguage(lang) {
-  if (typeof translations === 'undefined' || !translations[lang]) {
+  if (typeof translations === 'undefined' || !Object.hasOwn(translations, lang)) {
     lang = 'en';
   }
 
   currentLang = lang;
   document.documentElement.lang = lang;
-  localStorage.setItem('preferred-lang', lang);
+  try {
+    localStorage.setItem('preferred-lang', lang);
+  } catch {
+    // Language switching still works when storage is disabled.
+  }
 
   // Update URL without reload
   const url = new URL(window.location);
@@ -45,6 +49,7 @@ function setLanguage(lang) {
   // Update language buttons
   document.querySelectorAll('.lang-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.lang === lang);
+    btn.setAttribute('aria-pressed', btn.dataset.lang === lang);
   });
 
   // Show/hide language-specific content sections
@@ -58,19 +63,23 @@ function getPreferredLanguage() {
   // 1. Check URL parameter
   const urlParams = new URLSearchParams(window.location.search);
   const urlLang = urlParams.get('lang');
-  if (urlLang && typeof translations !== 'undefined' && translations[urlLang]) {
+  if (urlLang && typeof translations !== 'undefined' && Object.hasOwn(translations, urlLang)) {
     return urlLang;
   }
 
   // 2. Check localStorage
-  const storedLang = localStorage.getItem('preferred-lang');
-  if (storedLang && typeof translations !== 'undefined' && translations[storedLang]) {
-    return storedLang;
+  try {
+    const storedLang = localStorage.getItem('preferred-lang');
+    if (storedLang && typeof translations !== 'undefined' && Object.hasOwn(translations, storedLang)) {
+      return storedLang;
+    }
+  } catch {
+    // Use the browser language instead.
   }
 
   // 3. Check browser language
   const browserLang = navigator.language.split('-')[0];
-  if (typeof translations !== 'undefined' && translations[browserLang]) {
+  if (typeof translations !== 'undefined' && Object.hasOwn(translations, browserLang)) {
     return browserLang;
   }
 
@@ -101,11 +110,13 @@ function initFaqToggle() {
       // Close all other FAQ items
       document.querySelectorAll('.faq-item').forEach(i => {
         i.classList.remove('open');
+        i.querySelector('.faq-question')?.setAttribute('aria-expanded', 'false');
       });
 
       // Toggle this item
       if (!wasOpen) {
         item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
       }
     });
   });

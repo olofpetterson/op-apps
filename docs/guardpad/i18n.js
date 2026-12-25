@@ -2,18 +2,20 @@
 
 const translations = {
   en: {
+    "footer.allapps": "All apps",
     // Nav
     "nav.support": "Support",
     "nav.privacy": "Privacy",
 
     // Hero
-    "hero.title": "See what needs fixing on your site — and verify the improvement.",
-    "hero.subtitle": "GuardPad checks a website's security configuration from your iPhone or iPad, puts the three fixes that matter most at the top, and after you change your server tells you finding by finding what is resolved, still present, new — or could not be verified.",
-    "hero.cta": "Download on App Store",
-    "hero.badge.fixfirst": "Fix first",
-    "hero.badge.verify": "Rescan to verify",
-    "hero.badge.trial": "3-day PRO trial",
-    "hero.badge.private": "No account · no tracking",
+    "hero.title": "Which fixes matter most?",
+    "hero.subtitle": "Check your website’s security settings, tackle the top three issues and scan again to verify each fix.",
+    "hero.note": "Free scans.\nNo account needed.",
+    "preview.1": "Priority fixes",
+    "preview.2": "Quick fixes",
+    "preview.3": "Verification",
+    "preview.4": "Pinned sites",
+    "hero.cta": "View in App Store",
 
     // Features
     "features.title": "Understand, fix, verify",
@@ -32,7 +34,6 @@ const translations = {
     "features.private.desc": "No account. No analytics SDKs. No tracking. Scans run from your device and results stay on it. Feedback is optional — you see the whole message first and send it yourself.",
 
     // Screenshots
-    "screenshots.title": "See It in Action",
 
     // What's New
     "whatsnew.title": "What's New",
@@ -143,18 +144,20 @@ const translations = {
   },
 
   de: {
+    "footer.allapps": "Alle Apps",
     // Nav
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
 
     // Hero
-    "hero.title": "Sieh, was auf deiner Website zu beheben ist – und überprüfe die Verbesserung.",
-    "hero.subtitle": "GuardPad prüft die Sicherheitskonfiguration einer Website von deinem iPhone oder iPad aus, stellt die drei wichtigsten Korrekturen an den Anfang und zeigt dir nach einer Änderung am Server Befund für Befund, was behoben, noch vorhanden, neu ist – oder nicht überprüft werden konnte.",
+    "hero.title": "Was hat Priorität?",
+    "hero.subtitle": "Prüfe die Sicherheitseinstellungen deiner Website, behebe die drei wichtigsten Probleme und überprüfe jede Änderung mit einem neuen Scan.",
+    "hero.note": "Kostenlose Scans ohne Konto.",
+    "preview.1": "Prioritäten",
+    "preview.2": "Schnellhilfe",
+    "preview.3": "Überprüfung",
+    "preview.4": "Angeheftete Seiten",
     "hero.cta": "Im App Store laden",
-    "hero.badge.fixfirst": "Zuerst beheben",
-    "hero.badge.verify": "Erneut scannen zur Prüfung",
-    "hero.badge.trial": "3 Tage PRO gratis",
-    "hero.badge.private": "Kein Konto · kein Tracking",
 
     // Features
     "features.title": "Verstehen, beheben, überprüfen",
@@ -173,7 +176,6 @@ const translations = {
     "features.private.desc": "Kein Konto. Keine Analyse-SDKs. Kein Tracking. Scans laufen von deinem Gerät aus, und die Ergebnisse bleiben dort. Feedback ist freiwillig – du siehst zuerst die ganze Nachricht und sendest sie selbst.",
 
     // Screenshots
-    "screenshots.title": "Sieh es in Aktion",
 
     // What's New
     "whatsnew.title": "Neuigkeiten",
@@ -284,18 +286,20 @@ const translations = {
   },
 
   es: {
+    "footer.allapps": "Todas las apps",
     // Nav
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
 
     // Hero
-    "hero.title": "Descubre qué hay que corregir en tu sitio y verifica la mejora.",
-    "hero.subtitle": "GuardPad revisa la configuración de seguridad de un sitio web desde tu iPhone o iPad, pone primero las tres correcciones más importantes y, después de cambiar tu servidor, te dice hallazgo por hallazgo qué está resuelto, qué sigue presente, qué es nuevo y qué no se pudo verificar.",
+    "hero.title": "¿Qué corregir primero?",
+    "hero.subtitle": "Revisa la seguridad de tu sitio, soluciona los tres problemas principales y repite el análisis para verificar los cambios.",
+    "hero.note": "Análisis gratis sin cuenta.",
+    "preview.1": "Prioridades",
+    "preview.2": "Soluciones",
+    "preview.3": "Verificación",
+    "preview.4": "Sitios fijados",
     "hero.cta": "Descargar en App Store",
-    "hero.badge.fixfirst": "Corrige primero",
-    "hero.badge.verify": "Reescanea para verificar",
-    "hero.badge.trial": "Prueba PRO de 3 días",
-    "hero.badge.private": "Sin cuenta · sin rastreo",
 
     // Features
     "features.title": "Entender, corregir, verificar",
@@ -314,7 +318,6 @@ const translations = {
     "features.private.desc": "Sin cuenta. Sin SDK de analítica. Sin rastreo. Los escaneos se ejecutan desde tu dispositivo y los resultados se quedan en él. Los comentarios son opcionales: ves el mensaje completo primero y lo envías tú.",
 
     // Screenshots
-    "screenshots.title": "Míralo en Acción",
 
     // What's New
     "whatsnew.title": "Novedades",
@@ -425,18 +428,20 @@ const translations = {
   },
 
   ja: {
+    "footer.allapps": "すべてのアプリ",
     // Nav
     "nav.support": "サポート",
     "nav.privacy": "プライバシー",
 
     // Hero
-    "hero.title": "サイトで直すべき点を知り、改善を確認する。",
-    "hero.subtitle": "GuardPad は iPhone や iPad から Web サイトのセキュリティ設定をチェックし、最も重要な3つの修正を先頭に表示します。サーバーを変更した後は、指摘ごとに「解決済み」「未解決」「新規」「確認できず」を示します。",
+    "hero.title": "どこから直せばいい？",
+    "hero.subtitle": "サイトのセキュリティ設定を確認し、優先度の高い3件を修正。再スキャンで結果を確認できます。",
+    "hero.note": "無料スキャン。登録不要。",
+    "preview.1": "優先項目",
+    "preview.2": "修正方法",
+    "preview.3": "検証",
+    "preview.4": "固定したサイト",
     "hero.cta": "App Storeでダウンロード",
-    "hero.badge.fixfirst": "まず修正",
-    "hero.badge.verify": "再スキャンで確認",
-    "hero.badge.trial": "PRO 3日間無料",
-    "hero.badge.private": "アカウント不要・トラッキングなし",
 
     // Features
     "features.title": "理解し、修正し、確認する",
@@ -455,7 +460,6 @@ const translations = {
     "features.private.desc": "アカウント不要。分析 SDK なし。トラッキングなし。スキャンはデバイスから実行され、結果もデバイスに残ります。フィードバックは任意で、全文を確認してから自分で送信します。",
 
     // Screenshots
-    "screenshots.title": "実際の動作を見る",
 
     // What's New
     "whatsnew.title": "新機能",

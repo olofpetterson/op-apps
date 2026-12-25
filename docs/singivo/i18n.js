@@ -7,12 +7,14 @@ const translations = {
     "nav.privacy": "Privacy",
 
     // Hero
-    "hero.title": "Think you can't sing? Start with one comfortable note.",
-    "hero.subtitle": "Singivo listens while you hum or sing and tells you in plain words whether you are on the note, a little low or a little high. Short lessons, a few minutes each.",
+    "hero.title": "Start with one comfortable note.",
+    "hero.subtitle": "Hum or sing along. Singivo tells you if you’re on the note, a little low or a little high.",
+    "hero.note": "Beginner course included",
+    "preview.1": "Welcome",
+    "preview.2": "Practice",
+    "preview.3": "Course",
+    "preview.4": "High or low",
     "hero.cta": "Coming soon to the App Store",
-    "hero.badge.free": "Beginner course free",
-    "hero.badge.private": "No audio saved",
-    "hero.badge.noads": "No ads, no account",
 
     // Features
     "features.title": "A patient first step",
@@ -129,12 +131,14 @@ const translations = {
     "nav.support": "Support",
     "nav.privacy": "Integritet",
 
-    "hero.title": "Tror du att du inte kan sjunga? Börja med en bekväm ton.",
-    "hero.subtitle": "Singivo lyssnar medan du nynnar eller sjunger och säger i klartext om du ligger på tonen, lite lågt eller lite högt. Korta lektioner på några minuter.",
+    "hero.title": "Börja med en ton som känns bra.",
+    "hero.subtitle": "Nynna eller sjung med. Singivo berättar om du träffar tonen eller ligger lite för lågt eller högt.",
+    "hero.note": "Nybörjarkurs ingår",
+    "preview.1": "Välkommen",
+    "preview.2": "Övning",
+    "preview.3": "Kurs",
+    "preview.4": "Högt eller lågt",
     "hero.cta": "Kommer snart till App Store",
-    "hero.badge.free": "Nybörjarkursen är gratis",
-    "hero.badge.private": "Inget ljud sparas",
-    "hero.badge.noads": "Ingen reklam, inget konto",
 
     "features.title": "Ett tålmodigt första steg",
     "features.subtitle": "För vuxna som aldrig har varit säkra på att de kan hålla en ton.",

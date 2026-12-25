@@ -19,7 +19,7 @@
   <meta name="twitter:description" content="We scanned 217 major websites. Amazon, Microsoft, and LastPass all scored 0/100.">
   <meta name="twitter:image" content="https://olofpetterson.github.io/op-apps/guardpad/report-og.png">
 
-  <link rel="icon" href="favicon.ico">
+  <link rel="icon" href="icon.webp">
   <link rel="stylesheet" href="../shared/styles.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -501,9 +501,7 @@
   <!-- Navigation (matches op-apps guardpad pages) -->
   <nav class="navbar" role="navigation" aria-label="Main navigation">
     <div class="nav-content">
-      <a href="index.html" class="logo" aria-label="GuardPad Home">
-        <span class="logo-icon" style="font-size: 1.5rem;">&#128737;</span>
-        GuardPad
+      <a href="index.html" class="logo" aria-label="GuardPad Home"><img src="icon.webp" alt="" class="logo-icon" width="32" height="32"> GuardPad
       </a>
       <div class="nav-links">
         <a href="report.html" style="color: var(--color-accent);">Report</a>
@@ -556,7 +554,7 @@
 
       <p class="reveal">We scanned <strong>111 global sites</strong> and <strong>106 sites popular in Sweden</strong>, grading each on a 100-point scale across seven standard security headers.</p>
 
-      <div class="reveal" style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin: 1.5rem 0 2rem;">
+      <div class="reveal" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 2rem; margin: 1.5rem 0 2rem;">
 
         <div class="grade-chart">
           <div class="chart-title">Global Sites (109 scanned)</div>
@@ -800,7 +798,7 @@
       <!-- Top and Bottom -->
       <h2 class="reveal">Top and Bottom Performers</h2>
 
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;" class="reveal">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 2rem;" class="reveal">
 
         <div>
           <h3>Global &mdash; Best</h3>
@@ -846,7 +844,7 @@
 
       </div>
 
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 1.5rem;" class="reveal">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 2rem; margin-top: 1.5rem;" class="reveal">
 
         <div>
           <h3>Sweden &mdash; Best</h3>

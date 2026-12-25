@@ -2,18 +2,22 @@
 
 const translations = {
   en: {
+    "footer.allapps": "All apps",
     // Nav
     "nav.support": "Support",
     "nav.privacy": "Privacy",
 
     // Hero
-    "hero.title": "Synthwave Tower Defense",
-    "hero.subtitle": "Voltline is a premium tower defense game wrapped in a cyberpunk-synthwave aesthetic. 30 campaign levels, roguelite mode, survival, weekly challenges, epic bosses, and a procedural soundtrack. No ads. No pay-to-win.",
-    "hero.cta": "Download on App Store",
-    "hero.badge.levels": "30 Levels",
-    "hero.badge.roguelite": "Roguelite Mode",
-    "hero.badge.synergies": "Tower Synergies",
-    "hero.badge.bosses": "Epic Bosses",
+    "hero.title": "Defend the neon grid.",
+    "hero.subtitle": "Pair towers, unleash combos and hold back waves of enemies in this synthwave tower defense game.",
+    "hero.note": "30 campaign levels",
+    "preview.1": "Defenses",
+    "preview.2": "Boss battle",
+    "preview.3": "Tower pairs",
+    "preview.4": "Draft",
+    "preview.5": "Slow field",
+    "preview.6": "Career",
+    "hero.cta": "View in App Store",
 
     // Features
     "features.title": "Defend the Grid",
@@ -36,7 +40,6 @@ const translations = {
     "features.premium.desc": "No ads, no loot boxes, no gacha. Earn everything through gameplay. 12+ unlockable tower color schemes with HDR bloom.",
 
     // Screenshots
-    "screenshots.title": "See It in Action",
 
     // What's New
     "whatsnew.title": "What's New",
@@ -113,16 +116,20 @@ const translations = {
   },
 
   de: {
+    "footer.allapps": "Alle Apps",
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
 
-    "hero.title": "Synthwave Tower Defense",
-    "hero.subtitle": "Voltline ist ein Premium-Tower-Defense-Spiel im Cyberpunk-Synthwave-Stil. 30 Kampagnenlevel, Roguelite-Modus, Überlebensmodus, wöchentliche Herausforderungen, epische Bosse und ein prozeduraler Soundtrack. Keine Werbung. Kein Pay-to-Win.",
+    "hero.title": "Verteidige das Neonraster.",
+    "hero.subtitle": "Kombiniere Türme und halte Gegnerwellen in diesem Synthwave-Tower-Defense-Spiel auf.",
+    "hero.note": "30 Kampagnenlevel",
+    "preview.1": "Verteidigung",
+    "preview.2": "Bosskampf",
+    "preview.3": "Turmpaare",
+    "preview.4": "Auswahl",
+    "preview.5": "Bremsfeld",
+    "preview.6": "Karriere",
     "hero.cta": "Im App Store laden",
-    "hero.badge.levels": "30 Level",
-    "hero.badge.roguelite": "Roguelite-Modus",
-    "hero.badge.synergies": "Turm-Synergien",
-    "hero.badge.bosses": "Epische Bosse",
 
     "features.title": "Verteidige das Grid",
     "features.subtitle": "Sechs Turmtypen, drei Upgrade-Stufen und Synergien, die strategische Platzierung belohnen.",
@@ -143,7 +150,6 @@ const translations = {
     "features.premium.title": "Premium-Erlebnis",
     "features.premium.desc": "Keine Werbung, keine Lootboxen, kein Gacha. Verdiene alles durch Gameplay. 12+ freischaltbare Turm-Farbschemata mit HDR-Bloom.",
 
-    "screenshots.title": "Sieh es in Aktion",
 
     "whatsnew.title": "Neuigkeiten",
     "whatsnew.item1.title": "Slow-Field-Synergie",
@@ -215,16 +221,20 @@ const translations = {
   },
 
   es: {
+    "footer.allapps": "Todas las apps",
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
 
-    "hero.title": "Tower Defense Synthwave",
-    "hero.subtitle": "Voltline es un juego premium de tower defense con estética cyberpunk-synthwave. 30 niveles de campaña, modo roguelite, supervivencia, desafíos semanales, jefes épicos y banda sonora procedural. Sin anuncios. Sin pay-to-win.",
+    "hero.title": "Defiende la red de neón.",
+    "hero.subtitle": "Combina torres y frena oleadas de enemigos en este juego de defensa al ritmo del synthwave.",
+    "hero.note": "30 niveles de campaña",
+    "preview.1": "Defensas",
+    "preview.2": "Jefe final",
+    "preview.3": "Pares de torres",
+    "preview.4": "Selección",
+    "preview.5": "Campo lento",
+    "preview.6": "Trayectoria",
     "hero.cta": "Descargar en App Store",
-    "hero.badge.levels": "30 Niveles",
-    "hero.badge.roguelite": "Modo Roguelite",
-    "hero.badge.synergies": "Sinergias de Torres",
-    "hero.badge.bosses": "Jefes Épicos",
 
     "features.title": "Defiende la Cuadrícula",
     "features.subtitle": "Seis tipos de torre, tres niveles de mejora y sinergias que recompensan la ubicación estratégica.",
@@ -245,7 +255,6 @@ const translations = {
     "features.premium.title": "Experiencia Premium",
     "features.premium.desc": "Sin anuncios, sin loot boxes, sin gacha. Gana todo jugando. 12+ esquemas de color de torre desbloqueables con bloom HDR.",
 
-    "screenshots.title": "Míralo en Acción",
 
     "whatsnew.title": "Novedades",
     "whatsnew.item1.title": "Sinergia Slow Field",
@@ -317,16 +326,20 @@ const translations = {
   },
 
   ja: {
+    "footer.allapps": "すべてのアプリ",
     "nav.support": "サポート",
     "nav.privacy": "プライバシー",
 
-    "hero.title": "シンセウェーブ タワーディフェンス",
-    "hero.subtitle": "Voltlineはサイバーパンク・シンセウェーブ美学のプレミアムタワーディフェンスゲーム。キャンペーン30レベル、ローグライトモード、サバイバル、週替わりチャレンジ、エピックボス、プロシージャルサウンドトラック。広告なし。課金優遇なし。",
+    "hero.title": "ネオンのグリッドを守れ。",
+    "hero.subtitle": "シンセウェーブが響くタワーディフェンス。タワーを組み合わせて、押し寄せる敵を撃退しよう。",
+    "hero.note": "全30ステージ",
+    "preview.1": "防衛",
+    "preview.2": "ボス戦",
+    "preview.3": "タワーの連携",
+    "preview.4": "ドラフト",
+    "preview.5": "減速フィールド",
+    "preview.6": "戦績",
     "hero.cta": "App Storeでダウンロード",
-    "hero.badge.levels": "30レベル",
-    "hero.badge.roguelite": "ローグライトモード",
-    "hero.badge.synergies": "タワーシナジー",
-    "hero.badge.bosses": "エピックボス",
 
     "features.title": "グリッドを守れ",
     "features.subtitle": "6種類のタワー、3段階のアップグレード、戦略的配置を報いるシナジー。",
@@ -347,7 +360,6 @@ const translations = {
     "features.premium.title": "プレミアム体験",
     "features.premium.desc": "広告なし、ルートボックスなし、ガチャなし。ゲームプレイで全て獲得。12+のタワーカラースキーム。",
 
-    "screenshots.title": "実際の動作を見る",
 
     "whatsnew.title": "新機能",
     "whatsnew.item1.title": "Slow Fieldシナジー",
