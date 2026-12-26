@@ -2,6 +2,8 @@
 
 const translations = {
   en: {
+    "support.version.requires": "Requires iOS 17.0 or later. Compatible with iPhone and iPad.",
+
     "footer.allapps": "All apps",
     // Nav
     "nav.support": "Support",
@@ -9,8 +11,8 @@ const translations = {
 
     // Hero
     "hero.title": "What’s the BPM?",
-    "hero.subtitle": "See the tempo and frequency spectrum of the music around you in real time, or tap along to the beat.",
-    "hero.note": "Works offline",
+    "hero.subtitle": "Check the tempo, sound level and frequency spectrum around you in real time, or tap along to the beat.",
+    "hero.note": "Free. Works offline.",
     "preview.1": "Spectrum",
     "preview.2": "Booth mode",
     "preview.4": "Acid Green",
@@ -22,8 +24,8 @@ const translations = {
     "features.subtitle": "Professional audio analysis tools with a retro soul.",
     "features.bpm.title": "BPM Detection",
     "features.bpm.desc": "Accurate real-time tempo detection using onset analysis and Gaussian priors. Locks on fast and stays steady.",
-    "features.spectrum.title": "Spectrum Visualizer",
-    "features.spectrum.desc": "FFT-powered frequency spectrum with adjustable smoothing. See the music in real-time.",
+    "features.spectrum.title": "Spectrum and sound level",
+    "features.spectrum.desc": "Follow the bass, mids and highs while a color scale shows the estimated sound level in decibels.",
     "features.booth.title": "Booth Mode",
     "features.booth.desc": "Red low-light mode designed for dark DJ booths. Easy on the eyes, easy to read.",
     "features.genres.title": "Genre Presets",
@@ -100,12 +102,14 @@ const translations = {
   },
 
   de: {
+    "support.version.requires": "Erfordert iOS 17.0 oder neuer. Für iPhone und iPad.",
+
     "footer.allapps": "Alle Apps",
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
     "hero.title": "Wie hoch ist das Tempo?",
-    "hero.subtitle": "Sieh Tempo und Frequenzspektrum der Musik um dich herum in Echtzeit oder tippe im Takt mit.",
-    "hero.note": "Auch offline",
+    "hero.subtitle": "Verfolge Tempo, Schallpegel und Frequenzspektrum in Echtzeit oder tippe im Takt mit.",
+    "hero.note": "Kostenlos. Auch offline.",
     "preview.1": "Spektrum",
     "preview.2": "Booth-Modus",
     "preview.4": "Acid Green",
@@ -115,8 +119,8 @@ const translations = {
     "features.subtitle": "Professionelle Audio-Analyse mit Retro-Seele.",
     "features.bpm.title": "BPM-Erkennung",
     "features.bpm.desc": "Präzise Echtzeit-Tempoerkennung mit Onset-Analyse und Gaußschen Priors. Schnell erkannt, stabil gehalten.",
-    "features.spectrum.title": "Spektrum-Visualizer",
-    "features.spectrum.desc": "FFT-basiertes Frequenzspektrum mit einstellbarer Glättung. Sieh die Musik in Echtzeit.",
+    "features.spectrum.title": "Spektrum und Schallpegel",
+    "features.spectrum.desc": "Verfolge Bässe, Mitten und Höhen. Eine Farbskala zeigt den geschätzten Schallpegel in Dezibel.",
     "features.booth.title": "Booth-Modus",
     "features.booth.desc": "Roter Nachtmodus für dunkle DJ-Booths. Augenschonend und gut lesbar.",
     "features.genres.title": "Genre-Presets",
@@ -185,12 +189,14 @@ const translations = {
   },
 
   es: {
+    "support.version.requires": "Requiere iOS 17.0 o posterior. Compatible con iPhone y iPad.",
+
     "footer.allapps": "Todas las apps",
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
     "hero.title": "¿A cuántos BPM va?",
-    "hero.subtitle": "Mira el tempo y el espectro de frecuencias en tiempo real o marca el ritmo con el dedo.",
-    "hero.note": "Funciona sin conexión",
+    "hero.subtitle": "Consulta el tempo, el nivel de sonido y el espectro en tiempo real o marca el ritmo con el dedo.",
+    "hero.note": "Gratis. Sin conexión.",
     "preview.1": "Espectro",
     "preview.2": "Modo cabina",
     "preview.4": "Acid Green",
@@ -200,8 +206,8 @@ const translations = {
     "features.subtitle": "Herramientas profesionales de análisis de audio con alma retro.",
     "features.bpm.title": "Detección de BPM",
     "features.bpm.desc": "Detección de tempo precisa en tiempo real con análisis de onsets y priors gaussianos.",
-    "features.spectrum.title": "Visualizador de Espectro",
-    "features.spectrum.desc": "Espectro de frecuencias con FFT y suavizado ajustable. Ve la música en tiempo real.",
+    "features.spectrum.title": "Espectro y nivel de sonido",
+    "features.spectrum.desc": "Observa graves, medios y agudos junto a una escala de colores que indica el nivel estimado en decibelios.",
     "features.booth.title": "Modo Booth",
     "features.booth.desc": "Modo de luz roja baja para cabinas oscuras. Fácil de leer sin distracciones.",
     "features.genres.title": "Presets de Género",
@@ -270,12 +276,14 @@ const translations = {
   },
 
   ja: {
+    "support.version.requires": "iOS 17.0以降が必要です。iPhoneとiPadに対応しています。",
+
     "footer.allapps": "すべてのアプリ",
     "nav.support": "サポート",
     "nav.privacy": "プライバシー",
     "hero.title": "今の曲は何BPM？",
-    "hero.subtitle": "周りで流れる音楽のテンポと周波数スペクトルをリアルタイムで表示。タップでもテンポを測れます。",
-    "hero.note": "オフライン対応",
+    "hero.subtitle": "テンポ、音量、周波数スペクトルをリアルタイムで表示。タップでもテンポを測れます。",
+    "hero.note": "無料・オフライン対応",
     "preview.1": "スペクトル",
     "preview.2": "ブースモード",
     "preview.4": "Acid Green",
@@ -285,8 +293,8 @@ const translations = {
     "features.subtitle": "レトロな魂を持つプロフェッショナルなオーディオ分析ツール。",
     "features.bpm.title": "BPM検出",
     "features.bpm.desc": "オンセット分析とガウスプライアを使用した正確なリアルタイムテンポ検出。",
-    "features.spectrum.title": "スペクトラムビジュアライザー",
-    "features.spectrum.desc": "FFTベースの周波数スペクトラムとスムージング調整。リアルタイムで音楽を視覚化。",
+    "features.spectrum.title": "スペクトルと音量",
+    "features.spectrum.desc": "低域、中域、高域を確認しながら、色分けされた目安の音量をデシベルで確認できます。",
     "features.booth.title": "ブースモード",
     "features.booth.desc": "暗いDJブース用の赤色低光量モード。目に優しく読みやすい。",
     "features.genres.title": "ジャンルプリセット",

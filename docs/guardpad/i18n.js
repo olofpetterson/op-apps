@@ -2,14 +2,17 @@
 
 const translations = {
   en: {
+    "whatsnew.summary": "Preview a report with your logo, outstanding work and changes since the last scan. PRO exports PDF or Markdown and remembers your server for tailored setup instructions. New installs no longer start an automatic trial.",
+    "preview.5": "Client report",
+
     "footer.allapps": "All apps",
     // Nav
     "nav.support": "Support",
     "nav.privacy": "Privacy",
 
     // Hero
-    "hero.title": "Which fixes matter most?",
-    "hero.subtitle": "Check your website’s security settings, tackle the top three issues and scan again to verify each fix.",
+    "hero.title": "Show clients what you fixed.",
+    "hero.subtitle": "Check a site’s security settings, verify each fix with a second scan and preview a client report for free.",
     "hero.note": "Free scans.\nNo account needed.",
     "preview.1": "Priority fixes",
     "preview.2": "Quick fixes",
@@ -37,16 +40,6 @@ const translations = {
 
     // What's New
     "whatsnew.title": "What's New",
-    "whatsnew.item1.title": "Fix first",
-    "whatsnew.item1.desc": "Results now open with your top three fixes: what was observed, why it matters, and what to change.",
-    "whatsnew.item2.title": "Rescan to verify",
-    "whatsnew.item2.desc": "After changing your server, rescan from the fix list. Each earlier finding is marked Resolved, Still present, New or Not verified — and PDF and Markdown reports include the verification.",
-    "whatsnew.item3.title": "Honest monitoring status",
-    "whatsnew.item3.desc": "Each pinned domain shows when it was last checked in the background, whether the last check failed, and when the information may be out of date. You're told if Background App Refresh or notifications are off.",
-    "whatsnew.item4.title": "Feedback you control",
-    "whatsnew.item4.desc": "\"Report an incorrect result\" on findings, and \"Send Feedback / Request a Feature\" in Settings. You preview everything before you send it from Mail — nothing is sent automatically.",
-    "whatsnew.item5.title": "Fixes",
-    "whatsnew.item5.desc": "Scans of different sites are no longer compared, the SSL badge shows the direction of change, Restore Purchases syncs with the App Store first, and the largest text sizes no longer cut off the scan field.",
 
     // PRO
     "pro.title": "Free & PRO",
@@ -56,7 +49,7 @@ const translations = {
     "pro.feature3": "Background re-scans of pinned domains and certificate expiry reminders",
     "pro.feature5": "Batch scan of up to 50 URLs",
     "pro.plans": "Yearly or Lifetime",
-    "pro.priceNote": "Prices are shown in the App Store in your currency. Every PRO feature is free to try for 3 days.",
+    "pro.priceNote": "The App Store shows your local price and any introductory offer available to you on the yearly plan before purchase.",
     "pro.feature4": "Trends, posture dashboard and scan comparison",
     "pro.monitoringNote": "Background re-scans are periodic, not continuous: iOS decides when they run. Yearly covers up to five pinned domains, Lifetime covers one.",
 
@@ -82,7 +75,7 @@ const translations = {
     "support.faq.q4": "What's included in the SSL/TLS analysis?",
     "support.faq.a4": "We check certificate validity, expiration date, issuer, subject, key strength, and supported protocols. PRO includes detailed cipher suite analysis and post-quantum cipher detection.",
     "support.faq.q5": "How do I export a security report?",
-    "support.faq.a5": "After scanning, tap the share button to export a PDF or Markdown report. Reports include what was verified after a rescan. Export requires PRO.",
+    "support.faq.a5": "Open the client report from a scan or its history. Preview it for free, then use PRO to export a PDF or Markdown file.",
     "support.faq.q6": "Does GuardPad store my scan data?",
     "support.faq.a6": "All scan data is stored locally on your device. There is no account, and GuardPad uploads nothing to a server of its own.",
     "support.faq.q7": "Can I scan from Safari or with Siri?",
@@ -144,14 +137,17 @@ const translations = {
   },
 
   de: {
+    "whatsnew.summary": "Sieh dir den Bericht mit Logo, offenen Aufgaben und Änderungen seit dem letzten Scan an. PRO exportiert PDF oder Markdown und merkt sich deinen Server für passende Anleitungen. Bei Neuinstallationen startet kein automatischer Test mehr.",
+    "preview.5": "Kundenbericht",
+
     "footer.allapps": "Alle Apps",
     // Nav
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
 
     // Hero
-    "hero.title": "Was hat Priorität?",
-    "hero.subtitle": "Prüfe die Sicherheitseinstellungen deiner Website, behebe die drei wichtigsten Probleme und überprüfe jede Änderung mit einem neuen Scan.",
+    "hero.title": "Zeig Kunden, was du behoben hast.",
+    "hero.subtitle": "Prüfe die Sicherheitseinstellungen einer Website, bestätige Korrekturen mit einem zweiten Scan und sieh dir den Kundenbericht kostenlos an.",
     "hero.note": "Kostenlose Scans ohne Konto.",
     "preview.1": "Prioritäten",
     "preview.2": "Schnellhilfe",
@@ -179,16 +175,6 @@ const translations = {
 
     // What's New
     "whatsnew.title": "Neuigkeiten",
-    "whatsnew.item1.title": "Zuerst beheben",
-    "whatsnew.item1.desc": "Die Ergebnisse beginnen jetzt mit deinen drei wichtigsten Korrekturen: was beobachtet wurde, warum es wichtig ist und was zu ändern ist.",
-    "whatsnew.item2.title": "Erneut scannen zur Prüfung",
-    "whatsnew.item2.desc": "Scanne nach einer Serveränderung direkt aus der Korrekturliste erneut. Jeder frühere Befund wird als Behoben, Noch vorhanden, Neu oder Nicht überprüft markiert – und PDF- und Markdown-Berichte enthalten die Überprüfung.",
-    "whatsnew.item3.title": "Ehrlicher Überwachungsstatus",
-    "whatsnew.item3.desc": "Jede angeheftete Domain zeigt, wann sie zuletzt im Hintergrund geprüft wurde, ob die letzte Prüfung fehlgeschlagen ist und wann die Information veraltet sein kann. Du wirst informiert, wenn Hintergrundaktualisierung oder Mitteilungen deaktiviert sind.",
-    "whatsnew.item4.title": "Feedback unter deiner Kontrolle",
-    "whatsnew.item4.desc": "„Report an incorrect result“ bei Befunden und „Send Feedback / Request a Feature“ in den Einstellungen. Du siehst alles vorab und sendest es selbst aus Mail – nichts wird automatisch gesendet.",
-    "whatsnew.item5.title": "Fehlerbehebungen",
-    "whatsnew.item5.desc": "Scans verschiedener Websites werden nicht mehr verglichen, das SSL-Badge zeigt die Richtung der Änderung, „Käufe wiederherstellen“ synchronisiert zuerst mit dem App Store, und bei den größten Textgrößen wird das Scanfeld nicht mehr abgeschnitten.",
 
     // PRO
     "pro.title": "Gratis & PRO",
@@ -198,7 +184,7 @@ const translations = {
     "pro.feature3": "Hintergrund-Scans angehefteter Domains und Erinnerungen an ablaufende Zertifikate",
     "pro.feature5": "Stapel-Scan von bis zu 50 URLs",
     "pro.plans": "Jährlich oder Lifetime",
-    "pro.priceNote": "Die Preise werden im App Store in deiner Währung angezeigt. Alle PRO-Funktionen kannst du 3 Tage kostenlos testen.",
+    "pro.priceNote": "Vor dem Kauf siehst du im App Store den lokalen Preis und gegebenenfalls ein Einführungsangebot für das Jahresabo.",
     "pro.feature4": "Trends, Sicherheitsübersicht und Scan-Vergleich",
     "pro.monitoringNote": "Hintergrund-Scans erfolgen periodisch, nicht kontinuierlich: iOS entscheidet, wann sie laufen. Jährlich umfasst bis zu fünf angeheftete Domains, Lifetime eine.",
 
@@ -224,7 +210,7 @@ const translations = {
     "support.faq.q4": "Was beinhaltet die SSL/TLS-Analyse?",
     "support.faq.a4": "Wir prüfen Zertifikatsgültigkeit, Ablaufdatum, Aussteller, Betreff, Schlüsselstärke und unterstützte Protokolle. PRO enthält detaillierte Cipher-Suite-Analyse und Post-Quantum-Cipher-Erkennung.",
     "support.faq.q5": "Wie exportiere ich einen Sicherheitsbericht?",
-    "support.faq.a5": "Tippe nach dem Scan auf die Teilen-Taste, um einen PDF- oder Markdown-Bericht zu exportieren. Berichte enthalten, was nach einem erneuten Scan überprüft wurde. Export erfordert PRO.",
+    "support.faq.a5": "Öffne den Kundenbericht im Scan oder im Verlauf. Die Vorschau ist kostenlos. PRO exportiert PDF oder Markdown.",
     "support.faq.q6": "Speichert GuardPad meine Scan-Daten?",
     "support.faq.a6": "Alle Scandaten werden lokal auf deinem Gerät gespeichert. Es gibt kein Konto, und GuardPad lädt nichts auf einen eigenen Server hoch.",
     "support.faq.q7": "Kann ich aus Safari oder mit Siri scannen?",
@@ -286,14 +272,17 @@ const translations = {
   },
 
   es: {
+    "whatsnew.summary": "Previsualiza el informe con tu logo, tareas pendientes y cambios desde el último análisis. PRO exporta a PDF o Markdown y recuerda tu servidor para adaptar las instrucciones. Las nuevas instalaciones ya no inician una prueba automática.",
+    "preview.5": "Informe para clientes",
+
     "footer.allapps": "Todas las apps",
     // Nav
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
 
     // Hero
-    "hero.title": "¿Qué corregir primero?",
-    "hero.subtitle": "Revisa la seguridad de tu sitio, soluciona los tres problemas principales y repite el análisis para verificar los cambios.",
+    "hero.title": "Muestra a tus clientes qué has solucionado.",
+    "hero.subtitle": "Revisa la seguridad del sitio, verifica los cambios con otro análisis y consulta gratis la vista previa del informe para tu cliente.",
     "hero.note": "Análisis gratis sin cuenta.",
     "preview.1": "Prioridades",
     "preview.2": "Soluciones",
@@ -321,16 +310,6 @@ const translations = {
 
     // What's New
     "whatsnew.title": "Novedades",
-    "whatsnew.item1.title": "Corrige primero",
-    "whatsnew.item1.desc": "Los resultados ahora empiezan con tus tres correcciones principales: qué se observó, por qué importa y qué cambiar.",
-    "whatsnew.item2.title": "Reescanea para verificar",
-    "whatsnew.item2.desc": "Después de cambiar tu servidor, vuelve a escanear desde la lista de correcciones. Cada hallazgo anterior se marca como Resuelto, Sigue presente, Nuevo o No verificado, y los informes PDF y Markdown incluyen la verificación.",
-    "whatsnew.item3.title": "Estado de supervisión honesto",
-    "whatsnew.item3.desc": "Cada dominio fijado muestra cuándo se comprobó por última vez en segundo plano, si la última comprobación falló y cuándo la información puede estar desactualizada. Se te avisa si la actualización en segundo plano o las notificaciones están desactivadas.",
-    "whatsnew.item4.title": "Comentarios bajo tu control",
-    "whatsnew.item4.desc": "\"Report an incorrect result\" en los hallazgos y \"Send Feedback / Request a Feature\" en Ajustes. Lo revisas todo antes de enviarlo desde Mail: nada se envía automáticamente.",
-    "whatsnew.item5.title": "Correcciones",
-    "whatsnew.item5.desc": "Ya no se comparan escaneos de sitios distintos, la insignia SSL muestra la dirección del cambio, Restaurar compras sincroniza primero con el App Store y los tamaños de texto más grandes ya no cortan el campo de escaneo.",
 
     // PRO
     "pro.title": "Gratis y PRO",
@@ -340,7 +319,7 @@ const translations = {
     "pro.feature3": "Reescaneos en segundo plano de dominios fijados y avisos de caducidad de certificados",
     "pro.feature5": "Escaneo por lotes de hasta 50 URL",
     "pro.plans": "Anual o Lifetime",
-    "pro.priceNote": "Los precios se muestran en el App Store en tu moneda. Todas las funciones PRO se pueden probar gratis durante 3 días.",
+    "pro.priceNote": "Antes de comprar, el App Store muestra el precio local y las ofertas de introducción del plan anual que te correspondan.",
     "pro.feature4": "Tendencias, panel de postura y comparación de escaneos",
     "pro.monitoringNote": "Los reescaneos en segundo plano son periódicos, no continuos: iOS decide cuándo se ejecutan. Anual cubre hasta cinco dominios fijados; Lifetime cubre uno.",
 
@@ -366,7 +345,7 @@ const translations = {
     "support.faq.q4": "¿Qué incluye el análisis SSL/TLS?",
     "support.faq.a4": "Verificamos validez del certificado, fecha de expiración, emisor, sujeto, fortaleza de clave y protocolos soportados. PRO incluye análisis detallado de cipher suite y detección de cifrado post-cuántico.",
     "support.faq.q5": "¿Cómo exporto un informe de seguridad?",
-    "support.faq.a5": "Tras escanear, toca el botón de compartir para exportar un informe PDF o Markdown. Los informes incluyen lo que se verificó tras un reescaneo. La exportación requiere PRO.",
+    "support.faq.a5": "Abre el informe del análisis o del historial. La vista previa es gratuita. Con PRO puedes exportar a PDF o Markdown.",
     "support.faq.q6": "¿GuardPad almacena mis datos de escaneo?",
     "support.faq.a6": "Todos los datos de escaneo se guardan localmente en tu dispositivo. No hay cuenta y GuardPad no sube nada a un servidor propio.",
     "support.faq.q7": "¿Puedo escanear desde Safari o con Siri?",
@@ -428,14 +407,17 @@ const translations = {
   },
 
   ja: {
+    "whatsnew.summary": "ロゴ、残りの課題、前回からの変更点を含むレポートをプレビュー。PROではPDFやMarkdownに出力でき、サーバー設定も記憶します。新規インストール時の自動トライアルは終了しました。",
+    "preview.5": "顧客レポート",
+
     "footer.allapps": "すべてのアプリ",
     // Nav
     "nav.support": "サポート",
     "nav.privacy": "プライバシー",
 
     // Hero
-    "hero.title": "どこから直せばいい？",
-    "hero.subtitle": "サイトのセキュリティ設定を確認し、優先度の高い3件を修正。再スキャンで結果を確認できます。",
+    "hero.title": "修正結果を顧客に伝える。",
+    "hero.subtitle": "サイトのセキュリティ設定を確認し、再スキャンで修正を検証。顧客向けレポートを無料でプレビューできます。",
     "hero.note": "無料スキャン。登録不要。",
     "preview.1": "優先項目",
     "preview.2": "修正方法",
@@ -463,16 +445,6 @@ const translations = {
 
     // What's New
     "whatsnew.title": "新機能",
-    "whatsnew.item1.title": "まず修正",
-    "whatsnew.item1.desc": "結果の先頭に上位3つの修正を表示：観測内容、重要な理由、変更すべき点。",
-    "whatsnew.item2.title": "再スキャンで確認",
-    "whatsnew.item2.desc": "サーバー変更後、修正リストから再スキャン。以前の各指摘が「解決済み」「未解決」「新規」「確認できず」と表示され、PDF と Markdown のレポートにも確認結果が含まれます。",
-    "whatsnew.item3.title": "正直な監視ステータス",
-    "whatsnew.item3.desc": "ピン留めした各ドメインに、バックグラウンドでの最終チェック日時、前回のチェックの失敗、情報が古くなっている可能性を表示。Appのバックグラウンド更新や通知がオフの場合もお知らせします。",
-    "whatsnew.item4.title": "自分で管理できるフィードバック",
-    "whatsnew.item4.desc": "指摘の「Report an incorrect result」と、設定の「Send Feedback / Request a Feature」。送信前にすべてを確認し、メールから自分で送信します。自動送信は一切ありません。",
-    "whatsnew.item5.title": "修正",
-    "whatsnew.item5.desc": "異なるサイトのスキャンは比較されなくなり、SSL バッジが変化の方向を示し、「購入を復元」はまず App Store と同期し、最大の文字サイズでもスキャン欄が切れなくなりました。",
 
     // PRO
     "pro.title": "無料版と PRO",
@@ -482,7 +454,7 @@ const translations = {
     "pro.feature3": "ピン留めしたドメインのバックグラウンド再スキャンと証明書期限のリマインダー",
     "pro.feature5": "最大50件の URL の一括スキャン",
     "pro.plans": "年額または買い切り",
-    "pro.priceNote": "価格は App Store でお住まいの通貨で表示されます。すべての PRO 機能を3日間無料で試せます。",
+    "pro.priceNote": "購入前にApp Storeで地域の価格と、対象となる年間プランの初回特典を確認できます。",
     "pro.feature4": "トレンド、ポスチャーダッシュボード、スキャン比較",
     "pro.monitoringNote": "バックグラウンド再スキャンは定期的に行われ、常時ではありません。実行タイミングは iOS が決めます。年額は最大5つ、買い切りは1つのピン留めドメインが対象です。",
 
@@ -508,7 +480,7 @@ const translations = {
     "support.faq.q4": "SSL/TLS分析には何が含まれますか？",
     "support.faq.a4": "証明書の有効性、有効期限、発行者、サブジェクト、鍵の強度、サポートされるプロトコルを確認します。PROには詳細なcipher suite分析とポスト量子暗号検出が含まれます。",
     "support.faq.q5": "セキュリティレポートをエクスポートするには？",
-    "support.faq.a5": "スキャン後に共有ボタンをタップすると、PDF または Markdown のレポートを書き出せます。レポートには再スキャン後に確認された内容が含まれます。書き出しには PRO が必要です。",
+    "support.faq.a5": "スキャン結果または履歴から顧客向けレポートを開きます。プレビューは無料で、PROではPDFまたはMarkdownで出力できます。",
     "support.faq.q6": "GuardPadはスキャンデータを保存しますか？",
     "support.faq.a6": "スキャンデータはすべてデバイス内に保存されます。アカウントはなく、GuardPad が独自のサーバーに何かをアップロードすることはありません。",
     "support.faq.q7": "SafariやSiriからスキャンできますか？",

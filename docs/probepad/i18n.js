@@ -2,6 +2,9 @@
 
 const translations = {
   en: {
+    "whatsnew.summary": "Imported cURL timeouts now apply even to slow streams. Edits and renamed requests save more reliably, history reopens correctly and large responses scroll more smoothly. WebSocket reconnections are more reliable.",
+    "support.version.requires": "Requires iOS 17.0 or later. Compatible with iPhone and iPad.",
+
     "footer.allapps": "All apps",
     // Nav
     "nav.support": "Support",
@@ -34,14 +37,6 @@ const translations = {
     "background.widgets": "Home Screen and Lock Screen widgets show a saved request's last status. Free.",
     "privacysec.title": "Private by design",
     "privacysec.body": "Your requests, responses and secrets are stored on your device. No account, no analytics, no third-party SDKs. Requests go from your device straight to the API you are calling. ProbePad does not sync between devices.",
-    "whatsnew.item1.title": "New start screen",
-    "whatsnew.item1.desc": "Paste a cURL command, try an example request, or import a collection — right from first launch, and again whenever your request list is empty.",
-    "whatsnew.item2.title": "Clearer cURL import",
-    "whatsnew.item2.desc": "The cURL import sheet has a Paste button and says plainly that nothing is sent until you run the request yourself.",
-    "whatsnew.item3.title": "Import from the + menu (PRO)",
-    "whatsnew.item3.desc": "Postman and OpenAPI import are now in the + menu as well as in Settings.",
-    "whatsnew.item4.title": "A PRO screen that shows what you get",
-    "whatsnew.item4.desc": "The PRO screen opened from Settings now shows what PRO adds, instead of leading with a single feature.",
     "hero.cta": "View in App Store",
 
     // What's New
@@ -142,6 +137,9 @@ const translations = {
   },
 
   de: {
+    "whatsnew.summary": "Importierte cURL-Zeitlimits gelten auch bei langsamem Datenfluss. Änderungen und neue Namen werden zuverlässiger gespeichert. Der Verlauf öffnet sich wieder korrekt, große Antworten scrollen flüssiger und WebSockets verbinden sich zuverlässiger neu.",
+    "support.version.requires": "Erfordert iOS 17.0 oder neuer. Für iPhone und iPad.",
+
     "footer.allapps": "Alle Apps",
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
@@ -172,14 +170,6 @@ const translations = {
     "background.widgets": "Widgets für Home- und Sperrbildschirm zeigen den letzten Status einer gespeicherten Anfrage. Kostenlos.",
     "privacysec.title": "Von Grund auf privat",
     "privacysec.body": "Deine Anfragen, Antworten und Secrets werden auf deinem Gerät gespeichert. Kein Konto, keine Analytics, keine SDKs von Drittanbietern. Anfragen gehen von deinem Gerät direkt an die API, die du aufrufst. ProbePad synchronisiert nicht zwischen Geräten.",
-    "whatsnew.item1.title": "Neuer Startbildschirm",
-    "whatsnew.item1.desc": "cURL-Befehl einfügen, eine Beispielanfrage ausprobieren oder eine Sammlung importieren — direkt beim ersten Start und immer dann, wenn deine Anfragenliste leer ist.",
-    "whatsnew.item2.title": "Klarerer cURL-Import",
-    "whatsnew.item2.desc": "Der cURL-Import hat eine Einsetzen-Taste und sagt klar, dass nichts gesendet wird, bis du die Anfrage selbst ausführst.",
-    "whatsnew.item3.title": "Import im +-Menü (PRO)",
-    "whatsnew.item3.desc": "Postman- und OpenAPI-Import stehen jetzt auch im +-Menü, nicht nur in den Einstellungen.",
-    "whatsnew.item4.title": "Ein PRO-Bildschirm, der zeigt, was du bekommst",
-    "whatsnew.item4.desc": "Der PRO-Bildschirm aus den Einstellungen zeigt jetzt, was PRO bringt, statt eine einzelne Funktion voranzustellen.",
     "hero.cta": "Im App Store laden",
 
 
@@ -277,6 +267,9 @@ const translations = {
   },
 
   es: {
+    "whatsnew.summary": "Los límites de tiempo de cURL se respetan incluso con datos lentos. Se guardan mejor los cambios y los nombres, se recupera el historial al reabrir la app y mejoran el desplazamiento en respuestas grandes y la reconexión de WebSocket.",
+    "support.version.requires": "Requiere iOS 17.0 o posterior. Compatible con iPhone y iPad.",
+
     "footer.allapps": "Todas las apps",
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
@@ -307,14 +300,6 @@ const translations = {
     "background.widgets": "Los widgets de la pantalla de inicio y de bloqueo muestran el último estado de una solicitud guardada. Gratis.",
     "privacysec.title": "Privado por diseño",
     "privacysec.body": "Tus solicitudes, respuestas y secretos se guardan en tu dispositivo. Sin cuenta, sin analíticas, sin SDK de terceros. Las solicitudes van de tu dispositivo directamente a la API a la que llamas. ProbePad no sincroniza entre dispositivos.",
-    "whatsnew.item1.title": "Nueva pantalla de inicio",
-    "whatsnew.item1.desc": "Pega un comando cURL, prueba una solicitud de ejemplo o importa una colección, desde el primer arranque y siempre que tu lista de solicitudes esté vacía.",
-    "whatsnew.item2.title": "Importación de cURL más clara",
-    "whatsnew.item2.desc": "La importación de cURL tiene un botón Pegar y dice claramente que no se envía nada hasta que ejecutes la solicitud.",
-    "whatsnew.item3.title": "Importación desde el menú + (PRO)",
-    "whatsnew.item3.desc": "La importación de Postman y OpenAPI está ahora también en el menú +, además de en Ajustes.",
-    "whatsnew.item4.title": "Una pantalla de PRO que muestra lo que obtienes",
-    "whatsnew.item4.desc": "La pantalla de PRO que se abre desde Ajustes muestra ahora lo que añade PRO, en lugar de destacar una sola función.",
     "hero.cta": "Descargar en App Store",
 
 
@@ -412,6 +397,9 @@ const translations = {
   },
 
   ja: {
+    "whatsnew.summary": "cURLのタイムアウトを正しく読み込み、低速受信時にも適用します。編集や名前変更の保存と履歴の再表示を修正し、大きなレスポンスのスクロールやWebSocketの再接続を改善しました。",
+    "support.version.requires": "iOS 17.0以降が必要です。iPhoneとiPadに対応しています。",
+
     "footer.allapps": "すべてのアプリ",
     "nav.support": "サポート",
     "nav.privacy": "プライバシー",
@@ -442,14 +430,6 @@ const translations = {
     "background.widgets": "ホーム画面とロック画面のウィジェットに、保存済みリクエストの最新ステータスを表示。無料。",
     "privacysec.title": "プライバシー重視の設計",
     "privacysec.body": "リクエスト、レスポンス、シークレットはデバイス内に保存されます。アカウント不要。アナリティクスやサードパーティSDKは使用していません。リクエストはデバイスから呼び出し先のAPIへ直接送信されます。ProbePadはデバイス間の同期を行いません。",
-    "whatsnew.item1.title": "新しいスタート画面",
-    "whatsnew.item1.desc": "cURLコマンドの貼り付け、サンプルリクエストのお試し、コレクションのインポートを、初回起動時とリクエスト一覧が空のときにすぐ選べます。",
-    "whatsnew.item2.title": "わかりやすくなったcURLインポート",
-    "whatsnew.item2.desc": "cURLインポート画面にペーストボタンを追加し、自分で実行するまで何も送信されないことを明記しました。",
-    "whatsnew.item3.title": "「＋」メニューからインポート（PRO）",
-    "whatsnew.item3.desc": "PostmanとOpenAPIのインポートを、設定に加えて「＋」メニューからも開けるようにしました。",
-    "whatsnew.item4.title": "内容がわかるPRO画面",
-    "whatsnew.item4.desc": "設定から開くPRO画面が、特定の機能ではなく、PROで追加される内容を表示するようになりました。",
     "hero.cta": "App Storeでダウンロード",
 
 

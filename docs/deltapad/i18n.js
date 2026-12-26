@@ -2,6 +2,8 @@
 
 const translations = {
   en: {
+    "support.version.requires": "Requires iOS 26.2 or later. Compatible with iPhone and iPad.",
+
     "footer.allapps": "All apps",
     "nav.support": "Support",
     "nav.privacy": "Privacy",
@@ -28,7 +30,7 @@ const translations = {
     "features.timestamp.title": "Timestamp Converter",
     "features.timestamp.desc": "Convert between Unix timestamps and human-readable dates.",
     "features.jwt.title": "JWT Decoder",
-    "features.jwt.desc": "Decode a JWT to read its header, payload claims and time to expiry. Signatures are not verified.",
+    "features.jwt.desc": "Read the header for free. PRO shows payload claims and expiry. DeltaPad does not verify signatures.",
     "features.regex.title": "Regex Tester",
     "features.regex.desc": "Test regular expressions with real-time match highlighting and capture groups.",
     "features.hash.title": "Hash & HMAC",
@@ -132,6 +134,8 @@ const translations = {
   },
 
   de: {
+    "support.version.requires": "Erfordert iOS 26.2 oder neuer. Für iPhone und iPad.",
+
     "footer.allapps": "Alle Apps",
     "nav.support": "Support",
     "nav.privacy": "Datenschutz",
@@ -158,7 +162,7 @@ const translations = {
     "features.timestamp.title": "Zeitstempel-Konverter",
     "features.timestamp.desc": "Zwischen Unix-Zeitstempeln und lesbaren Daten konvertieren.",
     "features.jwt.title": "JWT Decoder",
-    "features.jwt.desc": "Dekodiere ein JWT und lies Header, Payload-Claims und die Zeit bis zum Ablauf. Signaturen werden nicht geprüft.",
+    "features.jwt.desc": "Lies den Header kostenlos. PRO zeigt Claims und Ablaufzeit. DeltaPad prüft keine Signaturen.",
     "features.regex.title": "Regex Tester",
     "features.regex.desc": "Regul\u00E4re Ausdr\u00FCcke mit Echtzeit-Hervorhebung und Erfassungsgruppen testen.",
     "features.hash.title": "Hash & HMAC",
@@ -262,6 +266,8 @@ const translations = {
   },
 
   es: {
+    "support.version.requires": "Requiere iOS 26.2 o posterior. Compatible con iPhone y iPad.",
+
     "footer.allapps": "Todas las apps",
     "nav.support": "Soporte",
     "nav.privacy": "Privacidad",
@@ -288,7 +294,7 @@ const translations = {
     "features.timestamp.title": "Conversor de Timestamp",
     "features.timestamp.desc": "Convierte entre timestamps Unix y fechas legibles.",
     "features.jwt.title": "Decodificador JWT",
-    "features.jwt.desc": "Decodifica un JWT para leer su cabecera, los claims del payload y el tiempo hasta que caduca. Las firmas no se verifican.",
+    "features.jwt.desc": "Lee la cabecera gratis. PRO muestra los datos de la carga útil y la caducidad. DeltaPad no verifica firmas.",
     "features.regex.title": "Probador Regex",
     "features.regex.desc": "Prueba expresiones regulares con resaltado de coincidencias en tiempo real y grupos de captura.",
     "features.hash.title": "Hash & HMAC",
@@ -392,6 +398,8 @@ const translations = {
   },
 
   ja: {
+    "support.version.requires": "iOS 26.2以降が必要です。iPhoneとiPadに対応しています。",
+
     "footer.allapps": "すべてのアプリ",
     "nav.support": "\u30B5\u30DD\u30FC\u30C8",
     "nav.privacy": "\u30D7\u30E9\u30A4\u30D0\u30B7\u30FC",
@@ -418,7 +426,7 @@ const translations = {
     "features.timestamp.title": "\u30BF\u30A4\u30E0\u30B9\u30BF\u30F3\u30D7\u30B3\u30F3\u30D0\u30FC\u30BF\u30FC",
     "features.timestamp.desc": "Unix\u30BF\u30A4\u30E0\u30B9\u30BF\u30F3\u30D7\u3068\u8AAD\u307F\u3084\u3059\u3044\u65E5\u4ED8\u9593\u3067\u5909\u63DB\u3002",
     "features.jwt.title": "JWT\u30C7\u30B3\u30FC\u30C0\u30FC",
-    "features.jwt.desc": "JWTをデコードして、ヘッダー、ペイロードのクレーム、有効期限までの時間を確認できます。署名の検証は行いません。",
+    "features.jwt.desc": "ヘッダーは無料。PROではペイロードと有効期限を表示。署名は検証しません。",
     "features.regex.title": "\u6B63\u898F\u8868\u73FE\u30C6\u30B9\u30BF\u30FC",
     "features.regex.desc": "\u30EA\u30A2\u30EB\u30BF\u30A4\u30E0\u30DE\u30C3\u30C1\u30CF\u30A4\u30E9\u30A4\u30C8\u3068\u30AD\u30E3\u30D7\u30C1\u30E3\u30B0\u30EB\u30FC\u30D7\u3067\u6B63\u898F\u8868\u73FE\u3092\u30C6\u30B9\u30C8\u3002",
     "features.hash.title": "\u30CF\u30C3\u30B7\u30E5 & HMAC",

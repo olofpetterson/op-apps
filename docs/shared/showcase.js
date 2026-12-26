@@ -148,6 +148,19 @@ function drawArtwork(container) {
       }
       break;
     }
+    case 'ironwing': {
+      for (const [x, y, scale] of [[1245, 335, .76], [1360, 330, .76], [1310, 208, 1]]) {
+        for (const offset of [-9, 9]) {
+          line(`M180 825 Q${x - 340} 950 ${x + offset * scale} ${y}`, .55, 2 * scale);
+        }
+        add('path', {
+          d: 'M0 -33 Q5 -33 5 -10 L36 3 V9 L4 6 L3 23 L12 28 V31 L0 29 L-12 31 V28 L-3 23 L-4 6 L-36 9 V3 L-5 -10 Q-5 -33 0 -33Z',
+          transform: `translate(${x} ${y}) rotate(27) scale(${scale})`,
+          fill: 'currentColor'
+        });
+      }
+      break;
+    }
     case 'voltline':
       for (let i = 0; i < 21; i++) {
         const y = 345 + i*11;

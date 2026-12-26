@@ -1,5 +1,7 @@
 const translations = {
   en: {
+    "ironwing": "Pacific arcade shooter",
+
     "title": "Apps by Olof Petterson",
     "all": "All apps",
     "tools": "Tools",
@@ -9,16 +11,17 @@ const translations = {
     "probepad": "API client for iPhone and iPad",
     "voltline": "Synthwave tower defense",
     "technobuddy": "Live BPM and spectrum analyzer",
-    "guardpad": "Website security scanner",
+    "guardpad": "Website checks and client reports",
     "deltapad": "20 offline developer tools",
     "beaconpad": "API and server monitoring",
     "singivo": "Singing lessons for beginners",
     "kiloverk": "Strength training log",
     "soon": "Coming soon",
-    "support": "Ironwing support",
     "contact": "Contact"
   },
   de: {
+    "ironwing": "Arcade-Shooter über dem Pazifik",
+
     "title": "Apps von Olof Petterson",
     "all": "Alle Apps",
     "tools": "Tools",
@@ -28,16 +31,17 @@ const translations = {
     "probepad": "API-Client für iPhone und iPad",
     "voltline": "Synthwave-Tower-Defense",
     "technobuddy": "BPM und Spektrum in Echtzeit",
-    "guardpad": "Sicherheitscheck für Websites",
+    "guardpad": "Website-Checks und Kundenberichte",
     "deltapad": "20 Offline-Entwicklertools",
     "beaconpad": "API- und Serverüberwachung",
     "singivo": "Gesangsunterricht für Anfänger",
     "kiloverk": "Krafttrainingstagebuch",
     "soon": "Demnächst",
-    "support": "Ironwing-Support",
     "contact": "Kontakt"
   },
   es: {
+    "ironwing": "Combate aéreo en el Pacífico",
+
     "title": "Apps de Olof Petterson",
     "all": "Todas",
     "tools": "Desarrollo",
@@ -47,16 +51,17 @@ const translations = {
     "probepad": "Cliente API para iPhone y iPad",
     "voltline": "Defensa de torres synthwave",
     "technobuddy": "BPM y espectro en tiempo real",
-    "guardpad": "Análisis de seguridad web",
+    "guardpad": "Análisis web e informes para clientes",
     "deltapad": "20 herramientas sin conexión",
     "beaconpad": "Monitor de API y servidores",
     "singivo": "Clases de canto para principiantes",
     "kiloverk": "Registro de fuerza",
     "soon": "Próximamente",
-    "support": "Soporte de Ironwing",
     "contact": "Contacto"
   },
   ja: {
+    "ironwing": "太平洋の空中戦シューティング",
+
     "title": "Olof Pettersonのアプリ",
     "all": "すべて",
     "tools": "開発ツール",
@@ -66,13 +71,12 @@ const translations = {
     "probepad": "iPhone・iPad用APIクライアント",
     "voltline": "シンセウェーブ・タワーディフェンス",
     "technobuddy": "BPMとスペクトルをリアルタイムで分析",
-    "guardpad": "サイトのセキュリティ診断",
+    "guardpad": "サイト診断と顧客用レポート",
     "deltapad": "オフライン開発ツール20種",
     "beaconpad": "APIとサーバーの監視",
     "singivo": "初心者のための歌のレッスン",
     "kiloverk": "筋トレ記録",
     "soon": "近日公開",
-    "support": "Ironwingのサポート",
     "contact": "お問い合わせ"
   }
 };

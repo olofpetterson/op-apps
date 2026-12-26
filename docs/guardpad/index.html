@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="GuardPad for iPhone and iPad: see what needs fixing on your site — and verify the improvement. Top fixes first, server config code, and a finding-by-finding check after you rescan.">
+  <meta name="description" content="Check website security and verify fixes on iPhone and iPad. Preview client reports free and export PDF or Markdown with GuardPad PRO.">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="GuardPad — fix and verify website security">
-  <meta property="og:description" content="See what needs fixing on your site — and verify the improvement. Top fixes first, then a finding-by-finding check after you rescan.">
+  <meta property="og:title" content="GuardPad - Security Scanner">
+  <meta property="og:description" content="Check website security and verify fixes on iPhone and iPad. Preview client reports free and export PDF or Markdown with GuardPad PRO.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://olofpetterson.github.io/op-apps/guardpad/">
   <meta property="og:image" content="https://olofpetterson.github.io/op-apps/guardpad/screenshot-3.png">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="GuardPad — fix and verify website security">
-  <meta name="twitter:description" content="See what needs fixing on your site — and verify the improvement.">
+  <meta name="twitter:title" content="GuardPad - Security Scanner">
+  <meta name="twitter:description" content="Check website security and verify fixes on iPhone and iPad. Preview client reports free and export PDF or Markdown with GuardPad PRO.">
 
   <!-- Language alternates -->
   <link rel="alternate" hreflang="en" href="?lang=en">
@@ -25,7 +25,7 @@
   <link rel="icon" href="icon.webp">
   <link rel="stylesheet" href="../shared/styles.css">
   <link rel="stylesheet" href="../shared/showcase.css">
-  <title>GuardPad - Fix and Verify Website Security</title>
+  <title>GuardPad - Security Scanner — OP Apps</title>
 </head>
 <body class="product" data-app="guardpad">
   <nav class="site-nav" aria-label="Main navigation">
@@ -55,24 +55,26 @@
     <div class="art" aria-hidden="true"></div>
     <div class="stage">
       <div class="hero-copy">
-        <h1 id="hero-title" data-i18n="hero.title">Which fixes matter most?</h1>
-        <p data-i18n="hero.subtitle">Check your website’s security settings, tackle the top three issues and scan again to verify each fix.</p>
+        <h1 id="hero-title" data-i18n="hero.title">Show clients what you fixed.</h1>
+        <p data-i18n="hero.subtitle">Check a site’s security settings, verify each fix with a second scan and preview a client report for free.</p>
         <div class="actions">
-          <a href="https://apps.apple.com/us/app/guardpad/id6759147267" class="cta-button" data-i18n="hero.cta">View in App Store</a>
+          <a href="https://apps.apple.com/app/guardpad-security-scanner/id6759147267" class="cta-button" data-i18n="hero.cta">View in App Store</a>
           <small data-i18n="hero.note">Free scans. No account needed.</small>
         </div>
       </div>
       <figure class="preview">
         <div class="phone">
-          <img src="screenshot-1.png" alt="GuardPad results with the FIX FIRST list: DMARC policy and Content-Security-Policy, each with what was observed, why it matters and the fix." fetchpriority="high">
-          <img src="screenshot-2.png" alt="Quick Fixes sheet showing observed, why it matters, fix, and an nginx config snippet." hidden loading="lazy">
-          <img src="screenshot-3.png" alt="Verification after a rescan: 4 resolved, 8 still present, with Content-Security-Policy, Permissions-Policy, Server and a session cookie marked resolved." hidden loading="lazy">
-          <img src="screenshot-4.png" alt="Pinned domains list: checked 3h ago, checked 6h ago, last check failed (timed out), last checked 2d ago — may be out of date." hidden loading="lazy">
+          <img src="screenshot-1.png" alt="Scan summary with a recommended fix and the client report preview button" fetchpriority="high">
+          <img src="screenshot-5.png" alt="Client report preview with a logo, next steps and PDF and Markdown export options" hidden loading="lazy">
+          <img src="screenshot-2.png" alt="Quick Fixes showing a Content-Security-Policy finding and nginx configuration" hidden loading="lazy">
+          <img src="screenshot-3.png" alt="Rescan showing four resolved findings and eight still present" hidden loading="lazy">
+          <img src="screenshot-4.png" alt="Pinned sites with recent, failed and overdue checks" hidden loading="lazy">
         </div>
         <figcaption hidden>
           <button type="button" data-step="-1" aria-label="Previous screenshot"></button>
           <div aria-live="polite">
             <span data-i18n="preview.1">Priority fixes</span>
+            <span data-i18n="preview.5" hidden>Client report</span>
             <span data-i18n="preview.2" hidden>Quick fixes</span>
             <span data-i18n="preview.3" hidden>Verification</span>
             <span data-i18n="preview.4" hidden>Pinned sites</span>
@@ -121,43 +123,10 @@
 
   <!-- What's New Section -->
   <section class="whats-new" aria-labelledby="whatsnew-title">
-    <div class="container">
-      <div class="section-header">
-        <span class="version-tag">v2.1</span>
-        <h2 id="whatsnew-title" data-i18n="whatsnew.title">What's New</h2>
-      </div>
-      <div class="whats-new-list">
-        <div class="whats-new-item">
-          <div class="whats-new-content">
-            <h3 data-i18n="whatsnew.item1.title">Fix first</h3>
-            <p data-i18n="whatsnew.item1.desc">Results now open with your top three fixes: what was observed, why it matters, and what to change.</p>
-          </div>
-        </div>
-        <div class="whats-new-item">
-          <div class="whats-new-content">
-            <h3 data-i18n="whatsnew.item2.title">Rescan to verify</h3>
-            <p data-i18n="whatsnew.item2.desc">After changing your server, rescan from the fix list. Each earlier finding is marked Resolved, Still present, New or Not verified — and PDF and Markdown reports include the verification.</p>
-          </div>
-        </div>
-        <div class="whats-new-item">
-          <div class="whats-new-content">
-            <h3 data-i18n="whatsnew.item3.title">Honest monitoring status</h3>
-            <p data-i18n="whatsnew.item3.desc">Each pinned domain shows when it was last checked in the background, whether the last check failed, and when the information may be out of date. You're told if Background App Refresh or notifications are off.</p>
-          </div>
-        </div>
-        <div class="whats-new-item">
-          <div class="whats-new-content">
-            <h3 data-i18n="whatsnew.item4.title">Feedback you control</h3>
-            <p data-i18n="whatsnew.item4.desc">"Report an incorrect result" on findings, and "Send Feedback / Request a Feature" in Settings. You preview everything before you send it from Mail — nothing is sent automatically.</p>
-          </div>
-        </div>
-        <div class="whats-new-item">
-          <div class="whats-new-content">
-            <h3 data-i18n="whatsnew.item5.title">Fixes</h3>
-            <p data-i18n="whatsnew.item5.desc">Scans of different sites are no longer compared, the SSL badge shows the direction of change, Restore Purchases syncs with the App Store first, and the largest text sizes no longer cut off the scan field.</p>
-          </div>
-        </div>
-      </div>
+    <div class="container container--narrow text-center">
+      <span class="version-tag">v2.2.0</span>
+      <h2 id="whatsnew-title" data-i18n="whatsnew.title">What's New</h2>
+      <p data-i18n="whatsnew.summary">Preview a report with your logo, outstanding work and changes since the last scan. PRO exports PDF or Markdown and remembers your server for tailored setup instructions. New installs no longer start an automatic trial.</p>
     </div>
   </section>
 
@@ -171,7 +140,7 @@
       <div class="pro-card">
         <span class="pro-badge">PRO</span>
         <p class="pro-price" data-i18n="pro.plans">Yearly or Lifetime</p>
-        <p class="pro-price-note" data-i18n="pro.priceNote">Prices are shown in the App Store in your currency. Every PRO feature is free to try for 3 days.</p>
+        <p class="pro-price-note" data-i18n="pro.priceNote">The App Store shows your local price and any introductory offer available to you on the yearly plan before purchase.</p>
         <ul class="pro-features">
           <li data-i18n="pro.feature1">Server config code for nginx, Apache, Express.js and Caddy</li>
           <li data-i18n="pro.feature2">PDF and Markdown reports, including what was verified</li>
@@ -180,7 +149,7 @@
           <li data-i18n="pro.feature5">Batch scan of up to 50 URLs</li>
         </ul>
         <p class="pro-price-note" data-i18n="pro.monitoringNote">Background re-scans are periodic, not continuous: iOS decides when they run. Yearly covers up to five pinned domains, Lifetime covers one.</p>
-        <a href="https://apps.apple.com/us/app/guardpad/id6759147267" class="cta-button" data-i18n="hero.cta">View in App Store</a>
+        <a href="https://apps.apple.com/app/guardpad-security-scanner/id6759147267" class="cta-button" data-i18n="hero.cta">View in App Store</a>
       </div>
     </div>
   </section>
@@ -190,7 +159,8 @@
     <div class="container">
       <h2 id="download-title" data-i18n="download.title">Fix it. Then verify it.</h2>
       <p data-i18n="download.subtitle">Only scan sites you own or are permitted to test.</p>
-      <a href="https://apps.apple.com/us/app/guardpad/id6759147267" class="cta-button" data-i18n="hero.cta">View in App Store</a>
+      <a href="https://apps.apple.com/app/guardpad-security-scanner/id6759147267" class="cta-button" data-i18n="hero.cta">View in App Store</a>
+      <p class="store-details">GuardPad - Security Scanner · v2.2.0 · iOS 26.2+</p>
     </div>
   </section>
 
