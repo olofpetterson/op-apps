@@ -13,7 +13,7 @@ const translations = {
     "preview.1": "Progress",
     "preview.2": "Log a set",
     "preview.3": "Program",
-    "hero.cta": "Coming soon to the App Store",
+    "hero.cta": "View in App Store",
 
     // Features
     "features.title": "Made for the next comparable workout",
@@ -41,8 +41,8 @@ const translations = {
     "plans.care": "Kiloverk is a training log, not a coach or medical advice. Choose weights you can handle safely.",
 
     // Download
-    "download.title": "Not in the App Store yet",
-    "download.subtitle": "Kiloverk is being tested. This page will link to the App Store when it is released.",
+    "download.title": "Log your next workout for free",
+    "download.subtitle": "Logging on iPhone and Apple Watch is free, with no account and no ads.",
 
     // Support
     "support.title": "Support",
@@ -145,7 +145,7 @@ const translations = {
     "preview.1": "Framsteg",
     "preview.2": "Logga ett set",
     "preview.3": "Program",
-    "hero.cta": "Kommer snart till App Store",
+    "hero.cta": "Visa i App Store",
 
     // Features
     "features.title": "Byggd för nästa jämförbara pass",
@@ -173,8 +173,8 @@ const translations = {
     "plans.care": "Kiloverk är en träningslogg, inte en tränare eller medicinsk rådgivning. Välj vikter som du hanterar säkert.",
 
     // Download
-    "download.title": "Finns inte i App Store än",
-    "download.subtitle": "Kiloverk testas. Den här sidan länkar till App Store när appen släpps.",
+    "download.title": "Logga nästa pass gratis",
+    "download.subtitle": "Loggning på iPhone och Apple Watch är gratis, utan konto och utan reklam.",
 
     // Support
     "support.title": "Support",
